@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Motoweiss Śrem – sklep motoryzacyjny i warsztat, Zamenhofa 18</title>
+<meta name="description" content="Motoweiss Jacek Weiss, ul. Zamenhofa 18 w Śremie. Części samochodowe i warsztat w jednym miejscu. Pon–pt 8–16, sob 9–13. Tel. 61 282 92 24.">
+<meta property="og:title" content="Motoweiss – sklep motoryzacyjny i warsztat w Śremie">
+<meta property="og:description" content="Część kupisz i zamontujesz w jednym miejscu. Zamenhofa 18, Śrem.">
+<meta property="og:image" content="img/p7.webp">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#E6E5E0">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=Public+Sans:wght@400;600;700&family=Martian+Mono:wght@500&display=swap&subset=latin-ext" rel="stylesheet">
+<link rel="stylesheet" href="../shared/base.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":["AutoRepair","AutoPartsStore"],"name":"Motoweiss Jacek Weiss","telephone":"+48612829224",
+"address":{"@type":"PostalAddress","streetAddress":"ul. Ludwika Zamenhofa 18","postalCode":"63-100","addressLocality":"Śrem","addressCountry":"PL"},
+"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"08:00","closes":"16:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"09:00","closes":"13:00"}],
+"aggregateRating":{"@type":"AggregateRating","ratingValue":"4.5","reviewCount":"144"}}
+</script>
+<style>
+:root { --bg:#E6E5E0; --surface:#D6D5CF; --ink:#0A0A0A; --muted:#55544F; --line:#B9B8B1; --accent:#14B8FF; --on-accent:#0A0A0A;
+  --f-display:"Big Shoulders Display", Impact, sans-serif; --f-text:"Public Sans", system-ui, sans-serif; --f-mono:"Martian Mono", monospace;
+  --btn-case: uppercase; --btn-track: .05em; --grain: .1; }
+h2 { font: 900 clamp(54px, 7vw, 112px)/.86 var(--f-display); text-transform: uppercase; letter-spacing: -.005em; }
+.nav { position: sticky; top: 0; z-index: 60; background: var(--bg); border-bottom: 3px solid var(--ink); }
+.nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 66px; gap: 24px; }
+.logo { font: 900 30px/1 var(--f-display); text-transform: uppercase; text-decoration: none; letter-spacing: .01em; }
+.logo span { background: var(--accent); padding: 0 4px; margin-left: 2px; }
+.nav ul { display: flex; gap: 28px; font-weight: 600; }
+.nav .btn { min-height: 44px; }
+section { padding: 120px 0; }
+
+/* hero: the line on top, then two doors that open on hover */
+.hero { padding: 36px 0 40px; min-height: calc(100svh - 66px); display: flex; }
+.hero .wrap { display: flex; flex-direction: column; gap: 28px; }
+.hero .top { display: grid; grid-template-columns: 7fr 5fr; gap: 32px; align-items: end; }
+.hero h1 { font: 900 clamp(52px, 7.4vw, 120px)/.84 var(--f-display); text-transform: uppercase; }
+.hero .lead { font-size: 19px; max-width: 28em; }
+.hero .lead .strike { white-space: nowrap; }
+.hero .cta { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 22px; }
+.doors { flex: 1; display: flex; gap: 12px; min-height: 300px; }
+.door { position: relative; flex: 1; display: block; overflow: hidden; text-decoration: none; background: var(--ink); transition: flex-grow .5s cubic-bezier(.2,.8,.2,1); }
+.door:hover { flex-grow: 1.6; }
+.door img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: .78; transition: transform .6s ease, opacity .3s ease; }
+.door:hover img { transform: scale(1.03); opacity: .9; }
+.door b { position: absolute; left: 16px; bottom: 6px; font: 900 clamp(56px, 8vw, 132px)/.8 var(--f-display); text-transform: uppercase; color: var(--bg); }
+.door .mono { position: absolute; left: 16px; top: 16px; background: var(--accent); color: var(--on-accent); padding: 5px 7px; }
+.door svg { position: absolute; right: 16px; bottom: 16px; width: 40px; height: 40px; color: var(--bg); transition: transform .25s ease; }
+.door:hover svg { transform: translate(4px, -4px); }
+
+/* workshop */
+.work .wrap { display: grid; grid-template-columns: repeat(12, 1fr); gap: 24px; align-items: start; }
+.work .txt { grid-column: 1 / span 6; }
+.work .txt > p { font-size: 20px; margin: 24px 0 40px; max-width: 28em; }
+.jobs li { display: grid; grid-template-columns: 1fr auto; gap: 16px; align-items: baseline; padding: 16px 0; border-top: 3px solid var(--ink); }
+.jobs li:last-child { border-bottom: 3px solid var(--ink); }
+.jobs b { font: 900 34px/1 var(--f-display); text-transform: uppercase; }
+.jobs .mono { color: var(--muted); }
+.work .ph1 { grid-column: 8 / span 5; aspect-ratio: 3/4; }
+.work .ph2 { grid-column: 8 / span 5; aspect-ratio: 3/2; }
+
+/* shop: black band */
+.shop { background: var(--ink); color: var(--bg); --line: #2A2A28; --muted: #9C9B95; }
+.shop .head { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; align-items: end; margin-bottom: 56px; }
+.shop .head p { color: var(--muted); font-size: 19px; max-width: 26em; }
+.cats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0 24px; margin-bottom: 64px; }
+.cats li { font: 700 clamp(26px, 2.6vw, 38px)/1 var(--f-display); text-transform: uppercase; padding: 18px 0; border-top: 1px solid var(--line); display: flex; gap: 14px; align-items: baseline; }
+.cats li::before { content: ""; width: 10px; height: 10px; background: var(--accent); flex: none; transform: translateY(-4px); }
+.three { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16px; }
+.three .ph { aspect-ratio: 1; }
+
+/* visit */
+.visit .street { display: block; font: 900 clamp(70px, 13vw, 210px)/.8 var(--f-display); text-transform: uppercase; text-decoration: none; margin: 24px 0 48px; }
+.visit .cols { display: grid; grid-template-columns: 5fr 4fr 3fr; gap: 48px; align-items: start; border-top: 3px solid var(--ink); padding-top: 28px; }
+.visit .hours { font-size: 18px; }
+.visit .hours tr.today td { color: var(--ink); box-shadow: inset 0 -3px 0 var(--accent); }
+.visit .tel { font: 900 48px/1 var(--f-display); text-decoration: none; }
+.visit .mono { color: var(--muted); display: block; margin-bottom: 12px; }
+footer { padding: 24px 0 32px; border-top: 3px solid var(--ink); font-size: 13px; color: var(--muted); }
+footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+
+@media (max-width: 1023px) {
+  .nav ul { display: none; }
+  .hero .top { grid-template-columns: 1fr; }
+  .work .txt { grid-column: 1 / -1; }
+  .work .ph1, .work .ph2 { grid-column: span 6; aspect-ratio: 3/4; }
+  .cats { grid-template-columns: 1fr 1fr; }
+  .visit .cols { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 767px) {
+  section { padding: 84px 0; }
+  .nav .btn { display: none; }
+  .hero { padding: 0 0 calc(20px + env(safe-area-inset-bottom)); }
+  .hero .wrap { gap: 20px; }
+  .doors { order: -1; margin: 0 -24px; min-height: 38vh; gap: 4px; }
+  .door b { font-size: 36px; left: 10px; }
+  .door svg { display: none; }
+  .hero .cta { display: grid; }
+  .shop .head { grid-template-columns: 1fr; }
+  .cats { grid-template-columns: 1fr; }
+  .three { grid-template-columns: 1fr 1fr; } .three .ph:first-child { grid-column: 1 / -1; aspect-ratio: 4/3; }
+  .visit .cols { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Przejdź do treści</a>
+<div class="grain" aria-hidden="true"></div>
+<div class="progress" aria-hidden="true"></div>
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Motoweiss, strona główna">Moto<span>weiss</span></a>
+    <nav aria-label="Główna"><ul><li><a class="ul" href="#warsztat">Warsztat</a></li><li><a class="ul" href="#sklep">Sklep</a></li><li><a class="ul" href="#dojazd">Dojazd</a></li></ul></nav>
+    <a class="btn" href="tel:+48612829224">61 282 92 24</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap">
+      <div class="top" data-enter>
+        <h1 data-words>Sklep motoryzacyjny i&nbsp;<span class="plq">warsztat</span> w&nbsp;Śremie</h1>
+        <div>
+          <p class="lead">Zamenhofa 18. Część kupujesz w sklepie, a montujemy ją od razu na miejscu. Bez <span class="strike">szukania mechanika</span>.</p>
+          <div class="cta">
+            <a class="btn" href="tel:+48612829224" data-hero-cta>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.18 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.1 9.9a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              Umów naprawę</a>
+            <a class="btn btn--line" href="#dojazd">Pon–pt 8–16, sob 9–13</a>
+          </div>
+        </div>
+      </div>
+      <div class="doors">
+        <a class="door" href="#warsztat"><img src="img/p2-800.webp" alt="Mechanik pochylony nad silnikiem w warsztacie" fetchpriority="high"><span class="mono">01</span><b>Warsztat</b>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+        <a class="door" href="#sklep"><img src="img/p4-800.webp" alt="Szuflada pełna kluczy płaskich" ><span class="mono">02</span><b>Sklep</b>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="work" id="warsztat">
+    <div class="wrap">
+      <div class="txt">
+        <h2>Odbierasz auto <span class="plq">tego samego dnia</span></h2>
+        <p>Przy prostszych naprawach tak to zwykle wygląda. Część jest na półce obok, więc nie czekamy na kuriera.</p>
+        <ul class="jobs">
+          <li><b>Naprawy bieżące</b><span class="mono">od ręki</span></li>
+          <li><b>Turbosprężarki</b><span class="mono">naprawa</span></li>
+          <li><b>Haki holownicze</b><span class="mono">montaż</span></li>
+          <li data-assumed><b>Olej i filtry</b><span class="mono">przegląd</span></li>
+        </ul>
+      </div>
+      <figure class="ph ph1"><img src="img/p1-800.webp" alt="Ręce z kluczem przy silniku" loading="lazy"></figure>
+      <figure class="ph ph2"><img src="img/p3-800.webp" alt="Mechanik wlewa olej do silnika" loading="lazy"></figure>
+    </div>
+  </section>
+
+  <section class="shop" id="sklep">
+    <div class="wrap">
+      <div class="head">
+        <h2>Sklep</h2>
+        <p>Nie ma czegoś na półce? Zamówimy pod twój model. Podaj numer VIN albo dane z dowodu rejestracyjnego.</p>
+      </div>
+      <ul class="cats" data-assumed>
+        <li>Oleje i płyny</li><li>Filtry</li><li>Klocki i tarcze</li>
+        <li>Akumulatory</li><li>Żarówki i wycieraczki</li><li>Chemia samochodowa</li>
+      </ul>
+      <div class="three">
+        <figure class="ph"><img src="img/p6-800.webp" alt="Części układu wydechowego zawieszone na ścianie" loading="lazy"></figure>
+        <figure class="ph"><img src="img/p5-800.webp" alt="Sportowy filtr powietrza w komorze silnika" loading="lazy"></figure>
+        <figure class="ph"><img src="img/p7-800.webp" alt="Hala serwisowa z samochodami na podnośnikach" loading="lazy"></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="visit" id="dojazd">
+    <div class="wrap">
+      <h2>Dojazd</h2>
+      <a class="street ul" href="https://www.google.com/maps/search/?api=1&query=Motoweiss+%C5%9Arem">Zamenhofa 18</a>
+      <div class="cols">
+        <table class="hours">
+          <tr data-days="1,2,3,4,5"><td>Poniedziałek – piątek</td><td>8:00 – 16:00</td></tr>
+          <tr data-days="6"><td>Sobota</td><td>9:00 – 13:00</td></tr>
+          <tr data-days="0"><td>Niedziela</td><td>zamknięte</td></tr>
+        </table>
+        <div><span class="mono">Telefon</span><a class="tel ul" href="tel:+48612829224">61 282 92 24</a></div>
+        <div><span class="mono">Trasa</span><a class="arrow ul" href="https://www.google.com/maps/dir/?api=1&destination=Motoweiss+%C5%9Arem">Google Maps <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Motoweiss Jacek Weiss, ul. Ludwika Zamenhofa 18, 63-100 Śrem</p>
+    <p>Projekt demonstracyjny, nie jest oficjalną stroną firmy. Zdjęcia: Unsplash</p>
+  </div>
+</footer>
+
+<nav class="actionbar" aria-label="Szybki kontakt">
+  <a class="btn" href="tel:+48612829224">Zadzwoń</a>
+  <a class="btn btn--line" href="https://www.google.com/maps/dir/?api=1&destination=Motoweiss+%C5%9Arem">Trasa</a>
+</nav>
+<script src="../shared/base.js"></script>
+</body>
+</html>

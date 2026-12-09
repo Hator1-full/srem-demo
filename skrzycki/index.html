@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Auto Centrum Skrzycki – mechanik i wymiana opon, Śrem, Kołłątaja 27</title>
+<meta name="description" content="Warsztat samochodowy przy ul. Kołłątaja 27 w Śremie. Wymiana i wyważanie kół, osobowe i dostawcze, mechanika. Pon–pt 7:00–16:00. Tel. 604 901 814.">
+<meta property="og:title" content="Auto Centrum Skrzycki – mechanik i opony w Śremie">
+<meta property="og:description" content="Wymiana i wyważanie kół bez czekania w sezonowych kolejkach. Kołłątaja 27, pon–pt od 7:00.">
+<meta property="og:image" content="img/p2.webp">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0E0F10">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=JetBrains+Mono:wght@500&display=swap&subset=latin-ext" rel="stylesheet">
+<link rel="stylesheet" href="../shared/base.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"AutoRepair","name":"Auto Centrum Skrzycki","telephone":["+48604901814","+48612835681"],
+"address":{"@type":"PostalAddress","streetAddress":"ul. Hugo Kołłątaja 27","postalCode":"63-100","addressLocality":"Śrem","addressCountry":"PL"},
+"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"07:00","closes":"16:00"}]}
+</script>
+<style>
+:root { --bg:#0E0F10; --surface:#1A1C1E; --ink:#F3F3F0; --muted:#8C8F92; --line:#2A2D30; --accent:#FFD400; --on-accent:#0E0F10;
+  --f-display:"Archivo", system-ui, sans-serif; --f-text:"Archivo", system-ui, sans-serif; --f-mono:"JetBrains Mono", monospace;
+  --btn-case: uppercase; --btn-track: .04em; --btn-shadow: #FFFFFF; --grain: .06; }
+.x { font-family: var(--f-display); font-stretch: 125%; font-weight: 900; text-transform: uppercase; letter-spacing: -.01em; }
+h2 { font: 900 clamp(40px, 5.6vw, 84px)/.92 var(--f-display); font-stretch: 125%; text-transform: uppercase; letter-spacing: -.02em; }
+.nav { position: sticky; top: 0; z-index: 60; background: var(--bg); border-bottom: 1px solid var(--line); }
+.nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 68px; gap: 24px; }
+.logo { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+.logo b { background: var(--accent); color: var(--on-accent); font: 900 18px/1 var(--f-display); font-stretch: 125%; padding: 8px 8px 7px; }
+.logo span { font-weight: 600; font-size: 15px; }
+.nav ul { display: flex; gap: 28px; font-weight: 600; font-size: 15px; }
+.nav .btn { min-height: 44px; }
+section { padding: 120px 0; }
+
+/* hero: desktop split, phone = photo on top, words and buttons under the thumb */
+.hero { padding: 32px 0 48px; min-height: calc(100svh - 68px); display: flex; align-items: stretch; }
+.hero .wrap { display: grid; grid-template-columns: 7fr 5fr; gap: 40px; }
+.hero .txt { display: flex; flex-direction: column; justify-content: flex-end; gap: 28px; padding-bottom: 8px; }
+.notice { color: var(--accent); }
+.notice::before { content: ""; display: inline-block; width: 8px; height: 8px; background: var(--accent); margin-right: 10px; vertical-align: 1px; }
+.hero h1 { font: 900 clamp(48px, 7.2vw, 116px)/.88 var(--f-display); font-stretch: 125%; text-transform: uppercase; letter-spacing: -.025em; }
+.hero h1 .plq { padding: 0 .08em .04em; margin: .06em 0; }
+.hero .lead { font-size: 20px; max-width: 32em; color: #C9CBCD; }
+.hero .lead .strike { white-space: nowrap; }
+.hero .cta { display: flex; gap: 12px; flex-wrap: wrap; }
+.hero .ph { min-height: 520px; }
+.readout { position: absolute; left: 12px; right: 12px; bottom: 12px; z-index: 3; display: flex; justify-content: space-between; color: var(--ink); }
+.readout span { background: var(--bg); padding: 5px 7px; }
+
+/* tyres: punch word, checklist, two photos */
+.tyres .grid { display: grid; grid-template-columns: repeat(12, 1fr); gap: 24px; align-items: start; }
+.punch { grid-column: 1 / -1; font: 900 clamp(56px, 19vw, 290px)/.8 var(--f-display); font-stretch: 125%; text-transform: uppercase; letter-spacing: -.04em; margin-bottom: 56px; }
+.tyres .list { grid-column: 1 / span 5; }
+.tyres .list h2 { font-size: clamp(34px, 3.4vw, 52px); }
+.tyres .list p { font-size: 20px; color: #C9CBCD; margin: 20px 0 36px; }
+.check li { display: grid; grid-template-columns: 32px 1fr; gap: 14px; padding: 18px 0; border-top: 1px solid var(--line); font-size: 19px; font-weight: 600; }
+.check li:last-child { border-bottom: 1px solid var(--line); }
+.check svg { width: 26px; height: 26px; color: var(--accent); }
+.tyres .ph1 { grid-column: 6 / span 4; aspect-ratio: 3/4; }
+.tyres .ph2 { grid-column: 10 / span 3; aspect-ratio: 3/4; margin-top: 120px; }
+
+/* workshop rows */
+.shop { background: var(--surface); padding-bottom: 0; }
+.shop .head { display: flex; justify-content: space-between; align-items: end; gap: 32px; margin-bottom: 56px; }
+.shop .head p { color: var(--muted); max-width: 26em; }
+.rows { display: grid; grid-template-columns: 1fr 1fr; gap: 0 48px; }
+.rows li { display: grid; grid-template-columns: 56px 1fr; gap: 16px; padding: 22px 0; border-top: 1px solid var(--line); align-items: baseline; }
+.rows .mono { color: var(--accent); }
+.rows b { display: block; font: 800 24px/1.15 var(--f-display); font-stretch: 112%; text-transform: uppercase; }
+.rows small { display: block; color: var(--muted); font-size: 16px; margin-top: 6px; }
+.bleed { margin-top: 72px; height: min(560px, 60vh); }
+.bleed img { object-position: 50% 60%; }
+
+/* visit */
+.visit .wrap { display: grid; grid-template-columns: 7fr 5fr; gap: 48px; align-items: end; }
+.street { display: block; font: 900 clamp(40px, 8.4vw, 128px)/.86 var(--f-display); font-stretch: 125%; text-transform: uppercase; letter-spacing: -.03em; text-decoration: none; margin: 28px 0 40px; }
+.phones a { display: block; font: 800 clamp(28px, 3vw, 40px)/1.2 var(--f-display); text-decoration: none; }
+.phones .mono { color: var(--muted); margin-top: 18px; display: block; }
+.visit .hours { font-size: 19px; }
+footer { padding: 28px 0 36px; border-top: 1px solid var(--line); color: var(--muted); font-size: 13px; }
+footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+
+/* bottom sheet: choose a number */
+.sheet { margin: auto auto 0; width: min(560px, 100%); max-width: 100%; border: 0; padding: 0; background: var(--surface); color: var(--ink); }
+.sheet::backdrop { background: rgb(0 0 0 / .6); }
+.sheet[open] { animation: up .28s cubic-bezier(.2,1,.3,1); }
+@keyframes up { from { transform: translateY(100%); } }
+.sheet .in { padding: 12px 20px calc(20px + env(safe-area-inset-bottom)); }
+.sheet .grab { width: 40px; height: 4px; background: var(--line); margin: 0 auto 16px; }
+.sheet h2 { font-size: 22px; margin-bottom: 8px; }
+.sheet a { display: flex; justify-content: space-between; align-items: center; padding: 18px 0; border-top: 1px solid var(--line); font-size: 20px; font-weight: 700; text-decoration: none; }
+.sheet a small { color: var(--muted); font-weight: 400; font-size: 15px; }
+.sheet button { width: 100%; margin-top: 12px; }
+
+@media (max-width: 1023px) {
+  .nav ul { display: none; }
+  .hero .wrap { grid-template-columns: 1fr 1fr; }
+  .tyres .list { grid-column: 1 / -1; }
+  .tyres .ph1 { grid-column: 1 / span 7; } .tyres .ph2 { grid-column: 8 / span 5; margin-top: 80px; }
+  .rows { grid-template-columns: 1fr; }
+  .visit .wrap { grid-template-columns: 1fr; }
+}
+@media (max-width: 767px) {
+  section { padding: 80px 0; }
+  .nav .btn { display: none; }
+  .hero { padding: 0; min-height: calc(100svh - 68px); }
+  .hero .wrap { width: 100%; grid-template-columns: 1fr; grid-template-rows: 1fr auto; gap: 0; }
+  .hero .ph { order: -1; min-height: 0; }
+  .hero .txt { padding: 24px 24px calc(20px + env(safe-area-inset-bottom)); gap: 16px; }
+  .hero .lead { font-size: 17px; }
+  .hero .cta { display: grid; grid-template-columns: 1fr; }
+  .hero .cta .btn--line { display: none; }
+  .punch { margin-bottom: 32px; }
+  .tyres .ph1, .tyres .ph2 { grid-column: span 6; margin-top: 0; }
+  .shop .head { flex-direction: column; align-items: start; }
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Przejdź do treści</a>
+<div class="grain" aria-hidden="true"></div>
+<div class="progress" aria-hidden="true"></div>
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Auto Centrum Skrzycki, strona główna"><b>ACS</b><span>Auto Centrum Skrzycki</span></a>
+    <nav aria-label="Główna"><ul><li><a class="ul" href="#opony">Opony</a></li><li><a class="ul" href="#warsztat">Warsztat</a></li><li><a class="ul" href="#dojazd">Dojazd</a></li></ul></nav>
+    <a class="btn" href="tel:+48604901814" data-sheet>Zadzwoń</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap">
+      <div class="txt" data-enter>
+        <p class="mono notice">Nowość: serwis ogumienia</p>
+        <h1 data-words><span class="plq">Opony</span> i mechanik w Śremie</h1>
+        <p class="lead">Kołłątaja 27. Osobowe i dostawcze. Wolny termin jeszcze w tym tygodniu, bez <span class="strike">kilku dni w kolejce</span>.</p>
+        <div class="cta">
+          <a class="btn" href="tel:+48604901814" data-sheet data-hero-cta>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.18 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.1 9.9a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Zarezerwuj termin</a>
+          <a class="btn btn--line" href="#dojazd">Pon–pt 7:00–16:00</a>
+        </div>
+      </div>
+      <figure class="ph bk"><img src="img/p2.webp" srcset="img/p2-800.webp 800w, img/p2.webp 1600w" sizes="(max-width: 767px) 100vw, 42vw" alt="Mechanik w rękawicach zdejmuje koło z samochodu" fetchpriority="high">
+        <figcaption class="readout mono" aria-hidden="true"><span>Kołłątaja 27</span><span>Od 7:00</span></figcaption></figure>
+    </div>
+  </section>
+
+  <div class="ticker" aria-hidden="true"><div>
+    <span>Wymiana opon</span><span>Wyważanie kół</span><span>Kontrola ogumienia</span><span>Osobowe i dostawcze</span><span>Mechanika</span>
+    <span>Wymiana opon</span><span>Wyważanie kół</span><span>Kontrola ogumienia</span><span>Osobowe i dostawcze</span><span>Mechanika</span>
+  </div></div>
+
+  <section class="tyres" id="opony">
+    <div class="wrap grid">
+      <p class="punch extrude" aria-hidden="true" data-scramble>Opony</p>
+      <div class="list">
+        <h2>Serwis ogumienia od listopada</h2>
+        <p>Uruchomiliśmy nową linię serwisową do opon, więc w sezonie nie trzeba czekać kilku dni na wolne stanowisko. Wystarczy zadzwonić i umówić godzinę.</p>
+        <ul class="check">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg>Wymiana opon w osobowych i dostawczych</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg>Precyzyjne wyważanie na nowoczesnym sprzęcie</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg>Kontrola bieżnika i ciśnienia przy okazji</li>
+        </ul>
+      </div>
+      <figure class="ph bk ph1" data-tag="Wyważanie"><img src="img/p1-800.webp" alt="Klucz pneumatyczny przy kole z felgą aluminiową" loading="lazy"></figure>
+      <figure class="ph ph2"><img src="img/p3-800.webp" alt="Komplet opon z felgą ułożony w stos" loading="lazy"></figure>
+    </div>
+  </section>
+
+  <section class="shop" id="warsztat">
+    <div class="wrap">
+      <div class="head">
+        <h2>Warsztat</h2>
+        <p>Zakres napraw i ceny podajemy przez telefon, po opisie usterki albo po krótkich oględzinach.</p>
+      </div>
+      <ol class="rows" data-assumed>
+        <li><span class="mono">01</span><div><b>Diagnostyka</b><small>odczyt błędów, jazda próbna</small></div></li>
+        <li><span class="mono">02</span><div><b>Hamulce</b><small>klocki, tarcze, płyn</small></div></li>
+        <li><span class="mono">03</span><div><b>Zawieszenie</b><small>amortyzatory, wahacze, łączniki</small></div></li>
+        <li><span class="mono">04</span><div><b>Olej i filtry</b><small>przegląd okresowy</small></div></li>
+      </ol>
+    </div>
+    <figure class="ph bleed"><img src="img/p4.webp" srcset="img/p4-800.webp 800w, img/p4.webp 1600w" sizes="100vw" alt="Hala warsztatu z podnośnikami i samochodami w naprawie" loading="lazy"></figure>
+  </section>
+
+  <section class="visit" id="dojazd">
+    <div class="wrap">
+      <div>
+        <h2>Dojazd</h2>
+        <a class="street ul" href="https://www.google.com/maps/search/?api=1&query=Auto+Centrum+Skrzycki+%C5%9Arem">Kołłątaja 27</a>
+        <div class="phones">
+          <a class="ul" href="tel:+48604901814">604 901 814</a>
+          <a class="ul" href="tel:+48612835681">61 283 56 81</a>
+          <span class="mono">Śrem · osobowe i dostawcze</span>
+        </div>
+      </div>
+      <table class="hours">
+        <tr data-days="1,2,3,4,5"><td>Poniedziałek – piątek</td><td>7:00 – 16:00</td></tr>
+        <tr data-days="6"><td>Sobota</td><td>zamknięte</td></tr>
+        <tr data-days="0"><td>Niedziela</td><td>zamknięte</td></tr>
+      </table>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>ACS Auto Centrum Skrzycki, ul. Hugo Kołłątaja 27, 63-100 Śrem</p>
+    <p>Projekt demonstracyjny, nie jest oficjalną stroną firmy. Zdjęcia: Unsplash</p>
+  </div>
+</footer>
+
+<dialog class="sheet" id="call" aria-labelledby="call-h">
+  <div class="in">
+    <div class="grab" aria-hidden="true"></div>
+    <h2 id="call-h">Zadzwoń do warsztatu</h2>
+    <a href="tel:+48604901814">604 901 814 <small>komórka</small></a>
+    <a href="tel:+48612835681">61 283 56 81 <small>stacjonarny</small></a>
+    <form method="dialog"><button class="btn btn--line">Zamknij</button></form>
+  </div>
+</dialog>
+
+<nav class="actionbar" aria-label="Szybki kontakt">
+  <a class="btn" href="tel:+48604901814" data-sheet>Zadzwoń</a>
+  <a class="btn btn--line" href="https://www.google.com/maps/dir/?api=1&destination=Auto+Centrum+Skrzycki+%C5%9Arem">Trasa</a>
+</nav>
+<script src="../shared/base.js"></script>
+<script>
+// two numbers: a bottom sheet lets you pick one (falls back to the first number without JS)
+const sheet = document.getElementById('call');
+document.querySelectorAll('[data-sheet]').forEach(a => a.addEventListener('click', e => { if (sheet.showModal) { e.preventDefault(); sheet.showModal(); } }));
+sheet.addEventListener('click', e => { if (e.target === sheet) sheet.close(); });
+</script>
+</body>
+</html>

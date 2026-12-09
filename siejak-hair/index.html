@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Siejak | HAIR – fryzjer i koloryzacja w Śremie, Powstańców Wlkp. 1</title>
+<meta name="description" content="Salon fryzjerski Michała Siejaka przy ul. Powstańców Wielkopolskich 1 w Śremie. Strzyżenie, koloryzacja, Air Touch. Wt–pt 8–20, sob 8–16. Tel. 733 793 833.">
+<meta property="og:title" content="Siejak | HAIR – fryzjer i koloryzacja w Śremie">
+<meta property="og:description" content="Strzyżenie, koloryzacja i Air Touch przy Powstańców Wielkopolskich 1.">
+<meta property="og:image" content="img/p1.webp">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#FAF8F6">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;1,6..96,500;1,6..96,800&family=Inter:wght@400;500;700&family=DM+Mono:wght@500&display=swap&subset=latin-ext" rel="stylesheet">
+<link rel="stylesheet" href="../shared/base.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"HairSalon","name":"Siejak | HAIR","telephone":"+48733793833",
+"address":{"@type":"PostalAddress","streetAddress":"ul. Powstańców Wielkopolskich 1","postalCode":"63-100","addressLocality":"Śrem","addressCountry":"PL"},
+"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Tuesday","Wednesday","Thursday","Friday"],"opens":"08:00","closes":"20:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"08:00","closes":"16:00"}],
+"aggregateRating":{"@type":"AggregateRating","ratingValue":"4.7","reviewCount":"146"}}
+</script>
+<style>
+:root { --bg:#FAF8F6; --surface:#EFEBE7; --ink:#0D0D0D; --muted:#6A6460; --line:#DCD6D0; --accent:#FF2E7E; --on-accent:#0D0D0D;
+  --f-display:"Bodoni Moda", Didot, serif; --f-text:"Inter", system-ui, sans-serif; --f-mono:"DM Mono", monospace; --btn-shadow: var(--ink); }
+.bd { font-family: var(--f-display); font-style: italic; font-weight: 500; letter-spacing: -.03em; }
+h2 { font: italic 500 clamp(44px, 5.8vw, 92px)/.95 var(--f-display); letter-spacing: -.035em; }
+.nav { position: sticky; top: 0; z-index: 60; background: var(--bg); border-bottom: 1.5px solid var(--ink); }
+.nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 64px; gap: 24px; }
+.logo { font: 700 15px/1 var(--f-text); letter-spacing: .24em; text-transform: uppercase; text-decoration: none; }
+.logo i { font-style: normal; color: var(--accent); }
+.nav ul { display: flex; gap: 28px; font-weight: 500; font-size: 15px; }
+.nav .btn { min-height: 42px; }
+section { padding: 120px 0; }
+
+/* hero: type-led, giant italic words overlapping a tall photo */
+.hero { padding: 0; min-height: calc(100svh - 64px); display: grid; grid-template-columns: 1fr 38%; }
+.hero .txt { display: flex; flex-direction: column; justify-content: space-between; padding: 48px 0 48px max(24px, (100vw - 1240px) / 2); gap: 32px; }
+.hero h1 { font: italic 500 clamp(64px, 9vw, 150px)/.86 var(--f-display); letter-spacing: -.045em; margin-right: -14vw; position: relative; z-index: 2; }
+.hero h1 .plq { font-style: normal; font-weight: 800; padding: 0 .1em .04em; }
+.hero .meta { display: grid; grid-template-columns: auto auto; justify-content: start; gap: 12px 48px; align-items: end; }
+.hero .lead { font-size: 19px; max-width: 24em; grid-column: 1 / -1; }
+.score { font: italic 800 64px/1 var(--f-display); }
+.score small { display: block; font: 500 12px/1.4 var(--f-mono); text-transform: uppercase; letter-spacing: .08em; font-style: normal; }
+.hero .ph { min-height: 100%; }
+.hero .ph img { object-position: 35% 50%; }
+
+/* prices: two columns of big italic names */
+.prices .head { display: flex; justify-content: space-between; align-items: end; gap: 32px; margin-bottom: 56px; border-bottom: 1.5px solid var(--ink); padding-bottom: 24px; }
+.prices .head p { color: var(--muted); max-width: 26em; }
+.cols { display: grid; grid-template-columns: 1fr 1fr; gap: 0 64px; }
+.price li { display: flex; justify-content: space-between; align-items: baseline; gap: 24px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+.price .n { font: italic 500 clamp(24px, 2.2vw, 32px)/1.15 var(--f-display); letter-spacing: -.02em; }
+.price .n small { display: block; font: 400 15px/1.5 var(--f-text); font-style: normal; color: var(--muted); letter-spacing: 0; }
+.price .p { font: 500 14px/1 var(--f-mono); white-space: nowrap; }
+.price li.hot .p { background: var(--accent); padding: 6px 8px; }
+
+/* air touch: black band, before/after strike, giant months */
+.air { background: var(--ink); color: var(--bg); --muted: #A09A95; --line: #2C2A29; }
+.air .wrap { display: grid; grid-template-columns: repeat(12, 1fr); gap: 24px; align-items: start; }
+.air .lead { grid-column: 1 / span 6; }
+.air .lead p { font-size: 20px; line-height: 1.55; margin-top: 28px; color: #D9D4CF; max-width: 30em; }
+.ba { margin-top: 48px; display: grid; gap: 10px; font: italic 500 clamp(30px, 3.2vw, 46px)/1.1 var(--f-display); }
+.ba .mono { font-style: normal; color: var(--accent); display: block; margin-bottom: 4px; }
+.air .tall { grid-column: 8 / span 5; aspect-ratio: 4/5; grid-row: span 2; }
+.months { grid-column: 1 / span 7; font: italic 800 clamp(120px, 17vw, 260px)/.8 var(--f-display); letter-spacing: -.05em; color: var(--accent); margin-top: 24px; }
+.months small { font: 500 13px/1.4 var(--f-mono); font-style: normal; color: var(--bg); letter-spacing: .08em; text-transform: uppercase; display: block; }
+
+/* the place: three frames at three sizes, offset */
+.place .head { display: grid; grid-template-columns: 7fr 5fr; gap: 24px; align-items: end; margin-bottom: 56px; }
+.place .head p { color: var(--muted); font-size: 18px; }
+.trio { display: grid; grid-template-columns: 5fr 4fr 3fr; gap: 20px; align-items: start; }
+.trio .ph:nth-child(1) { aspect-ratio: 4/5; } .trio .ph:nth-child(2) { aspect-ratio: 1; margin-top: 96px; } .trio .ph:nth-child(3) { aspect-ratio: 3/4; margin-top: 32px; }
+
+/* visit */
+.visit .wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+.visit .panel { display: flex; flex-direction: column; gap: 32px; padding-right: 32px; }
+.street { font: italic 500 clamp(44px, 5.6vw, 84px)/.95 var(--f-display); letter-spacing: -.035em; text-decoration: none; }
+.visit .ph { aspect-ratio: 4/5; }
+.visit .btns { display: flex; gap: 12px; flex-wrap: wrap; }
+footer { padding: 24px 0 32px; border-top: 1.5px solid var(--ink); font-size: 13px; color: var(--muted); }
+footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+
+@media (max-width: 1023px) {
+  .nav ul { display: none; }
+  .hero { grid-template-columns: 1fr 42%; }
+  .hero h1 { font-size: clamp(56px, 9.6vw, 100px); }
+  .cols { gap: 0 32px; }
+  .air .lead, .months { grid-column: 1 / span 7; } .air .tall { grid-column: 8 / span 5; }
+}
+@media (max-width: 767px) {
+  section { padding: 84px 0; }
+  .nav .btn { display: none; }
+  .hero { grid-template-columns: 1fr; grid-template-rows: 1fr auto; min-height: calc(100svh - 64px); }
+  .hero .ph { order: -1; min-height: 0; }
+  .hero .txt { padding: 20px 24px calc(20px + env(safe-area-inset-bottom)); gap: 18px; }
+  .hero h1 { font-size: clamp(44px, 13vw, 64px); margin: 0; }
+  .hero .meta { grid-template-columns: 1fr; }
+  .hero .score { display: none; }
+  .hero .meta .btn { width: 100%; }
+  .prices .head, .place .head { display: flex; flex-direction: column; align-items: start; }
+  .cols, .visit .wrap { grid-template-columns: 1fr; }
+  .air .lead, .months, .air .tall { grid-column: 1 / -1; }
+  .air .tall { grid-row: auto; aspect-ratio: 4/3; }
+  .trio { grid-template-columns: 1fr 1fr; }
+  .trio .ph:nth-child(1) { grid-column: 1 / -1; aspect-ratio: 4/3; }
+  .trio .ph:nth-child(2), .trio .ph:nth-child(3) { margin-top: 0; aspect-ratio: 1; }
+  .visit .panel { padding: 0; }
+  .visit .ph { aspect-ratio: 4/3; }
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Przejdź do treści</a>
+<div class="progress" aria-hidden="true"></div>
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Siejak HAIR, strona główna">Siejak <i>/</i> Hair</a>
+    <nav aria-label="Główna"><ul><li><a class="ul" href="#cennik">Cennik</a></li><li><a class="ul" href="#air-touch">Air Touch</a></li><li><a class="ul" href="#dojazd">Dojazd</a></li></ul></nav>
+    <a class="btn" href="tel:+48733793833">Umów wizytę</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="txt">
+      <h1 data-words>Kolor, cięcie i&nbsp;<span class="plq">Air&nbsp;Touch</span> w&nbsp;Śremie</h1>
+      <div class="meta" data-enter>
+        <p class="lead">Salon Michała Siejaka przy Powstańców Wielkopolskich 1. Od wtorku do soboty, od ósmej rano.</p>
+        <a class="btn" href="tel:+48733793833" data-hero-cta>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.18 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.1 9.9a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          Umów wizytę: 733 793 833</a>
+        <p class="score">4,7<small>Google · 146 opinii</small></p>
+      </div>
+    </div>
+    <figure class="ph"><img src="img/p1.webp" srcset="img/p1-800.webp 800w, img/p1.webp 1600w" sizes="(max-width: 767px) 100vw, 38vw" alt="Fryzjer układa rude, kręcone włosy klientki" fetchpriority="high"></figure>
+  </section>
+
+  <section class="prices" id="cennik">
+    <div class="wrap">
+      <div class="head">
+        <h2>Cennik</h2>
+        <p>Cena zależy od długości i gęstości włosów. Kwotę usłyszysz przy konsultacji, zanim cokolwiek nałożymy.</p>
+      </div>
+      <div class="cols">
+        <ul class="price" data-assumed>
+          <li><span class="n">Strzyżenie damskie<small>mycie i modelowanie w cenie</small></span><span class="p">od 90 zł</span></li>
+          <li><span class="n">Strzyżenie męskie</span><span class="p">od 60 zł</span></li>
+          <li><span class="n">Koloryzacja jednolita</span><span class="p">od 200 zł</span></li>
+          <li><span class="n">Odświeżenie odrostu</span><span class="p">od 160 zł</span></li>
+        </ul>
+        <ul class="price" data-assumed>
+          <li class="hot"><span class="n">Air Touch<small>z tonowaniem i pielęgnacją</small></span><span class="p">od 550 zł</span></li>
+          <li><span class="n">Balayage</span><span class="p">od 450 zł</span></li>
+          <li><span class="n">Rekonstrukcja włosów</span><span class="p">od 120 zł</span></li>
+          <li><span class="n">Upięcie okolicznościowe</span><span class="p">od 150 zł</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="air" id="air-touch">
+    <div class="wrap">
+      <div class="lead">
+        <h2>Air Touch, jasny kolor bez twardej linii odrostu</h2>
+        <p>Z każdego pasma wydmuchujemy suszarką krótsze włosy i rozjaśniamy tylko dłuższe. Kolor schodzi od nasady miękko, więc odrost długo nie rzuca się w oczy.</p>
+        <div class="ba" data-inview>
+          <p><span class="mono">Klasyczne pasemka</span><span class="strike">wizyta co 6 tygodni</span></p>
+        </div>
+      </div>
+      <figure class="ph tall"><img src="img/p5.webp" srcset="img/p5-800.webp 800w, img/p5.webp 1600w" sizes="(max-width: 767px) 100vw, 40vw" alt="Długie, falowane włosy rozjaśnione od nasady do końcówek" loading="lazy"></figure>
+      <p class="months">3–4<small>miesiące do kolejnej wizyty po Air Touch</small></p>
+    </div>
+  </section>
+
+  <section class="place">
+    <div class="wrap">
+      <div class="head">
+        <h2>Salon przy Powstańców</h2>
+        <p>Przy dłuższej koloryzacji dostaniesz kawę. Jesienią bywa dyniowe latte, które klientki wspominają w opiniach.</p>
+      </div>
+      <div class="trio">
+        <figure class="ph"><img src="img/p7.webp" srcset="img/p7-800.webp 800w, img/p7.webp 1600w" sizes="(max-width: 767px) 100vw, 40vw" alt="Fryzjer nakłada farbę na pasmo włosów na folii" loading="lazy"></figure>
+        <figure class="ph"><img src="img/p2-800.webp" alt="Mycie włosów przy umywalce" loading="lazy"></figure>
+        <figure class="ph"><img src="img/p4-800.webp" alt="Stylistka kręci włosy lokówką" loading="lazy"></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="visit" id="dojazd">
+    <div class="wrap">
+      <div class="panel">
+        <h2>Dojazd</h2>
+        <a class="street ul" href="https://www.google.com/maps/search/?api=1&query=Siejak+HAIR+%C5%9Arem">Powstańców Wielkopolskich 1</a>
+        <table class="hours">
+          <tr data-days="2,3,4,5"><td>Wtorek – piątek</td><td>8:00 – 20:00</td></tr>
+          <tr data-days="6"><td>Sobota</td><td>8:00 – 16:00</td></tr>
+          <tr data-days="0,1"><td>Niedziela, poniedziałek</td><td>zamknięte</td></tr>
+        </table>
+        <div class="btns">
+          <a class="btn" href="tel:+48733793833">Zadzwoń: 733 793 833</a>
+          <a class="btn btn--line" href="https://www.google.com/maps/dir/?api=1&destination=Siejak+HAIR+%C5%9Arem">Wyznacz trasę</a>
+        </div>
+      </div>
+      <figure class="ph"><img src="img/p3-800.webp" alt="Nakładanie odżywki na długie włosy przy myjni" loading="lazy"></figure>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Siejak | HAIR, ul. Powstańców Wielkopolskich 1, 63-100 Śrem</p>
+    <p>Projekt demonstracyjny, nie jest oficjalną stroną firmy. Zdjęcia: Unsplash</p>
+  </div>
+</footer>
+
+<nav class="actionbar" aria-label="Szybki kontakt">
+  <a class="btn" href="tel:+48733793833">Zadzwoń</a>
+  <a class="btn btn--line" href="https://www.google.com/maps/dir/?api=1&destination=Siejak+HAIR+%C5%9Arem">Trasa</a>
+</nav>
+<script src="../shared/base.js"></script>
+</body>
+</html>
