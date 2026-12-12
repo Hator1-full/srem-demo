@@ -6,22 +6,28 @@
 <title>Śrem – 5 stron demonstracyjnych</title>
 <meta name="robots" content="noindex">
 <style>
-body { margin: 0; background: #0E0F10; color: #F3F3F0; font: 17px/1.5 system-ui, sans-serif; }
-main { width: min(900px, 100% - 48px); margin: 64px auto; }
-h1 { font-size: 40px; margin: 0 0 32px; }
-a { display: flex; justify-content: space-between; gap: 16px; padding: 20px 0; border-top: 1px solid #2A2D30; color: inherit; text-decoration: none; font-size: 22px; }
-a:hover { color: #FFD400; }
-small { color: #8C8F92; font-size: 15px; }
+body { margin: 0; background: #F2F3F5; color: #15171A; font: 17px/1.5 system-ui, sans-serif; }
+main { width: min(900px, 100% - 40px); margin: 56px auto; }
+h1 { font-size: 36px; margin: 0 0 28px; }
+ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+a { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 20px 22px; border-radius: 14px; background: #fff; color: inherit; text-decoration: none; font-size: 20px; font-weight: 600;
+  box-shadow: 0 1px 2px rgb(16 18 22 / .05), 0 10px 28px -14px rgb(16 18 22 / .18); transition: box-shadow .2s, transform .2s; }
+a:hover { transform: translateY(-2px); box-shadow: 0 2px 4px rgb(16 18 22 / .06), 0 20px 40px -16px rgb(16 18 22 / .26); }
+a:focus-visible { outline: 3px solid #2B59C3; outline-offset: 3px; }
+small { color: #5D6168; font-size: 15px; font-weight: 400; text-align: right; }
+i { display: inline-block; width: 12px; height: 12px; border-radius: 50%; margin-right: 12px; background: var(--c); }
 </style>
 </head>
 <body>
 <main>
   <h1>Śrem – strony demo</h1>
-  <a href="siejak-hair/">Siejak | HAIR <small>fryzjer, brak strony</small></a>
-  <a href="bokobrody/">Bokobrody Barbershop <small>barber, brak strony</small></a>
-  <a href="slodowa/">Słodowa bar <small>burgery, brak strony</small></a>
-  <a href="skrzycki/">Auto Centrum Skrzycki <small>warsztat, strona nie działa</small></a>
-  <a href="motoweiss/">Motoweiss <small>sklep i warsztat, przekierowanie na FB</small></a>
+  <ul>
+    <li><a href="siejak-hair/"><span><i style="--c:#C81F6A"></i>Siejak | HAIR</span> <small>fryzjer, brak strony</small></a></li>
+    <li><a href="bokobrody/"><span><i style="--c:#D9232B"></i>Bokobrody Barbershop</span> <small>barber, brak strony</small></a></li>
+    <li><a href="slodowa/"><span><i style="--c:#1846C7"></i>Słodowa bar</span> <small>burgery, brak strony</small></a></li>
+    <li><a href="skrzycki/"><span><i style="--c:#FFCC00"></i>Auto Centrum Skrzycki</span> <small>warsztat, strona nie działa</small></a></li>
+    <li><a href="motoweiss/"><span><i style="--c:#00A6C8"></i>Motoweiss</span> <small>sklep i warsztat, przekierowanie na FB</small></a></li>
+  </ul>
 </main>
 </body>
 </html>

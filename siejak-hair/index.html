@@ -10,10 +10,11 @@
 <meta property="og:description" content="Strzyżenie, koloryzacja i Air Touch przy Powstańców Wielkopolskich 1.">
 <meta property="og:image" content="img/p1.webp">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#FAF8F6">
+<meta name="theme-color" content="#FFFFFF">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;1,6..96,500;1,6..96,800&family=Inter:wght@400;500;700&family=DM+Mono:wght@500&display=swap&subset=latin-ext" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;1,6..96,500;1,6..96,600&family=Manrope:wght@400;500;600;700;800&display=swap&subset=latin-ext" rel="stylesheet">
 <link rel="stylesheet" href="../shared/base.css">
+<script>document.documentElement.classList.add('js')</script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"HairSalon","name":"Siejak | HAIR","telephone":"+48733793833",
 "address":{"@type":"PostalAddress","streetAddress":"ul. Powstańców Wielkopolskich 1","postalCode":"63-100","addressLocality":"Śrem","addressCountry":"PL"},
@@ -21,139 +22,161 @@
 "aggregateRating":{"@type":"AggregateRating","ratingValue":"4.7","reviewCount":"146"}}
 </script>
 <style>
-:root { --bg:#FAF8F6; --surface:#EFEBE7; --ink:#0D0D0D; --muted:#6A6460; --line:#DCD6D0; --accent:#FF2E7E; --on-accent:#0D0D0D;
-  --f-display:"Bodoni Moda", Didot, serif; --f-text:"Inter", system-ui, sans-serif; --f-mono:"DM Mono", monospace; --btn-shadow: var(--ink); }
-.bd { font-family: var(--f-display); font-style: italic; font-weight: 500; letter-spacing: -.03em; }
-h2 { font: italic 500 clamp(44px, 5.8vw, 92px)/.95 var(--f-display); letter-spacing: -.035em; }
-.nav { position: sticky; top: 0; z-index: 60; background: var(--bg); border-bottom: 1.5px solid var(--ink); }
-.nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 64px; gap: 24px; }
-.logo { font: 700 15px/1 var(--f-text); letter-spacing: .24em; text-transform: uppercase; text-decoration: none; }
-.logo i { font-style: normal; color: var(--accent); }
-.nav ul { display: flex; gap: 28px; font-weight: 500; font-size: 15px; }
-.nav .btn { min-height: 42px; }
-section { padding: 120px 0; }
+:root { --bg:#FFFFFF; --surface:#FFFFFF; --soft:#F7F1F5; --ink:#2A1027; --muted:#6F5A6B;
+  --plum:#3A1236; --accent:#C81F6A; --accent-hover:#A8175A; --on-accent:#FFFFFF; --accent-soft:#FBE7F0; --on-soft:#9D1554;
+  --shadow: 0 1px 2px rgb(58 18 54 / .05), 0 12px 32px -16px rgb(58 18 54 / .22); --shadow-hover: 0 2px 4px rgb(58 18 54 / .06), 0 22px 44px -18px rgb(58 18 54 / .3);
+  --f-head:"Bodoni Moda", Didot, serif; --f-text:"Manrope", system-ui, sans-serif; --f-btn:"Manrope", system-ui, sans-serif;
+  --r: 20px; --r-btn: 999px; }
+h2 { font: italic 500 clamp(38px, 4.6vw, 64px)/1.02 var(--f-head); letter-spacing: -.02em; }
+h3 { font: 700 18px/1.3 var(--f-text); }
+section { padding: clamp(72px, 9vw, 120px) 0; }
+.lead { color: var(--muted); font-size: 18px; max-width: 34em; margin-top: 16px; }
+.sec-head { display: flex; justify-content: space-between; align-items: end; gap: 20px 48px; flex-wrap: wrap; margin-bottom: 44px; }
 
-/* hero: type-led, giant italic words overlapping a tall photo */
-.hero { padding: 0; min-height: calc(100svh - 64px); display: grid; grid-template-columns: 1fr 38%; }
-.hero .txt { display: flex; flex-direction: column; justify-content: space-between; padding: 48px 0 48px max(24px, (100vw - 1240px) / 2); gap: 32px; }
-.hero h1 { font: italic 500 clamp(64px, 9vw, 150px)/.86 var(--f-display); letter-spacing: -.045em; margin-right: -14vw; position: relative; z-index: 2; }
-.hero h1 .plq { font-style: normal; font-weight: 800; padding: 0 .1em .04em; }
-.hero .meta { display: grid; grid-template-columns: auto auto; justify-content: start; gap: 12px 48px; align-items: end; }
-.hero .lead { font-size: 19px; max-width: 24em; grid-column: 1 / -1; }
-.score { font: italic 800 64px/1 var(--f-display); }
-.score small { display: block; font: 500 12px/1.4 var(--f-mono); text-transform: uppercase; letter-spacing: .08em; font-style: normal; }
-.hero .ph { min-height: 100%; }
-.hero .ph img { object-position: 35% 50%; }
+.nav { position: sticky; top: 0; z-index: 60; background: rgb(255 255 255 / .94); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); box-shadow: 0 8px 24px -20px rgb(58 18 54 / .5); }
+.nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 70px; gap: 24px; }
+.logo { font: italic 600 26px/1 var(--f-head); letter-spacing: -.02em; text-decoration: none; color: var(--plum); }
+.logo span { font: 700 13px/1 var(--f-text); font-style: normal; letter-spacing: .02em; color: var(--accent); margin-left: 6px; }
+.nav ul { display: flex; gap: 4px; margin-left: auto; }
+.nav ul a { display: block; padding: 10px 16px; border-radius: 999px; font-weight: 600; font-size: 15px; text-decoration: none; color: var(--muted); transition: background-color .2s, color .2s; }
+.nav ul a:hover { background: var(--soft); color: var(--ink); }
 
-/* prices: two columns of big italic names */
-.prices .head { display: flex; justify-content: space-between; align-items: end; gap: 32px; margin-bottom: 56px; border-bottom: 1.5px solid var(--ink); padding-bottom: 24px; }
-.prices .head p { color: var(--muted); max-width: 26em; }
-.cols { display: grid; grid-template-columns: 1fr 1fr; gap: 0 64px; }
-.price li { display: flex; justify-content: space-between; align-items: baseline; gap: 24px; padding: 16px 0; border-bottom: 1px solid var(--line); }
-.price .n { font: italic 500 clamp(24px, 2.2vw, 32px)/1.15 var(--f-display); letter-spacing: -.02em; }
-.price .n small { display: block; font: 400 15px/1.5 var(--f-text); font-style: normal; color: var(--muted); letter-spacing: 0; }
-.price .p { font: 500 14px/1 var(--f-mono); white-space: nowrap; }
-.price li.hot .p { background: var(--accent); padding: 6px 8px; }
+/* hero */
+.hero { padding: clamp(40px, 6vw, 80px) 0 clamp(64px, 8vw, 104px); }
+.hero .wrap { display: grid; grid-template-columns: 1.05fr .95fr; gap: clamp(32px, 5vw, 72px); align-items: center; }
+.hero h1 { font: italic 500 clamp(52px, 7vw, 100px)/.98 var(--f-head); letter-spacing: -.035em; color: var(--plum); }
+.hero h1 em { color: var(--accent); }
+.hero .sub { font-size: 19px; color: var(--muted); max-width: 30em; margin-top: 24px; }
+.hero .cta { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 32px; }
+.hero .meta { display: flex; gap: 12px 28px; flex-wrap: wrap; align-items: center; margin-top: 30px; font-size: 15px; color: var(--muted); }
+.hero .rating b { color: var(--ink); font-family: var(--f-text); }
+.hero .photo { aspect-ratio: 4 / 5; border-radius: 28px 28px 160px 28px; box-shadow: var(--shadow); }
+.hero .photo img { object-position: 35% 50%; }
 
-/* air touch: black band, before/after strike, giant months */
-.air { background: var(--ink); color: var(--bg); --muted: #A09A95; --line: #2C2A29; }
-.air .wrap { display: grid; grid-template-columns: repeat(12, 1fr); gap: 24px; align-items: start; }
-.air .lead { grid-column: 1 / span 6; }
-.air .lead p { font-size: 20px; line-height: 1.55; margin-top: 28px; color: #D9D4CF; max-width: 30em; }
-.ba { margin-top: 48px; display: grid; gap: 10px; font: italic 500 clamp(30px, 3.2vw, 46px)/1.1 var(--f-display); }
-.ba .mono { font-style: normal; color: var(--accent); display: block; margin-bottom: 4px; }
-.air .tall { grid-column: 8 / span 5; aspect-ratio: 4/5; grid-row: span 2; }
-.months { grid-column: 1 / span 7; font: italic 800 clamp(120px, 17vw, 260px)/.8 var(--f-display); letter-spacing: -.05em; color: var(--accent); margin-top: 24px; }
-.months small { font: 500 13px/1.4 var(--f-mono); font-style: normal; color: var(--bg); letter-spacing: .08em; text-transform: uppercase; display: block; }
+/* cennik */
+.price-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.price-list { padding: 14px; display: grid; gap: 2px; align-content: start; }
+.price-list li { display: flex; justify-content: space-between; align-items: center; gap: 20px; padding: 16px 18px; border-radius: 14px; }
+.price-list .n { font-weight: 700; font-size: 17px; }
+.price-list .n small { display: block; font-weight: 400; font-size: 14px; color: var(--muted); }
+.price-list .p { font-weight: 800; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.price-list .p small { font-weight: 500; color: var(--muted); font-size: 14px; margin-right: 3px; }
+.price-list li.hot { background: var(--accent-soft); }
+.price-list li.hot .n, .price-list li.hot .p { color: var(--on-soft); }
 
-/* the place: three frames at three sizes, offset */
-.place .head { display: grid; grid-template-columns: 7fr 5fr; gap: 24px; align-items: end; margin-bottom: 56px; }
-.place .head p { color: var(--muted); font-size: 18px; }
-.trio { display: grid; grid-template-columns: 5fr 4fr 3fr; gap: 20px; align-items: start; }
-.trio .ph:nth-child(1) { aspect-ratio: 4/5; } .trio .ph:nth-child(2) { aspect-ratio: 1; margin-top: 96px; } .trio .ph:nth-child(3) { aspect-ratio: 3/4; margin-top: 32px; }
+/* air touch */
+.air { background: var(--plum); color: #F8EEF5; --muted: #D6BCD0; }
+.air .wrap { display: grid; grid-template-columns: 1.25fr .75fr; gap: clamp(32px, 5vw, 72px); align-items: center; }
+.air h2 { color: #fff; }
+.air .lead { color: var(--muted); }
+.compare { margin-top: 40px; display: grid; gap: 26px; }
+.row-h { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; flex-wrap: wrap; margin-bottom: 10px; }
+.row-h b { font-size: 17px; }
+.row-h span { font: italic 600 26px/1 var(--f-head); color: #fff; }
+.row-h span small { font: 500 14px/1 var(--f-text); font-style: normal; color: var(--muted); margin-left: 6px; }
+.track { display: flex; gap: 4px; height: 44px; }
+.track i { flex: var(--w, 1); border-radius: 10px; background: rgb(255 255 255 / .16); transform-origin: 0 50%; }
+.track.at i { background: #F05A9B; }
+.js .compare .track i { transform: scaleX(0); transition: transform .5s var(--ease); transition-delay: calc(var(--k) * 70ms); }
+.js .compare.in .track i { transform: none; }
+.scale { display: flex; justify-content: space-between; font-size: 13px; color: var(--muted); margin-top: 8px; }
+.air .photo { aspect-ratio: 4 / 5; }
+.air .note { font-size: 14px; color: var(--muted); margin-top: 22px; }
 
-/* visit */
-.visit .wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
-.visit .panel { display: flex; flex-direction: column; gap: 32px; padding-right: 32px; }
-.street { font: italic 500 clamp(44px, 5.6vw, 84px)/.95 var(--f-display); letter-spacing: -.035em; text-decoration: none; }
-.visit .ph { aspect-ratio: 4/5; }
-.visit .btns { display: flex; gap: 12px; flex-wrap: wrap; }
-footer { padding: 24px 0 32px; border-top: 1.5px solid var(--ink); font-size: 13px; color: var(--muted); }
+/* salon */
+.salon { display: grid; grid-template-columns: 1.2fr 1fr 1fr; grid-template-rows: 250px 250px; gap: 16px; }
+.salon .photo:nth-child(1) { grid-row: 1 / 3; }
+.coffee { grid-column: 2 / 4; padding: 28px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px; background: var(--soft); box-shadow: none; }
+.coffee p { color: var(--muted); }
+.coffee b { font: italic 600 30px/1.1 var(--f-head); color: var(--plum); }
+
+/* dojazd */
+.visit { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.visit .info { padding: 36px; display: flex; flex-direction: column; gap: 24px; }
+.visit .street { font: italic 500 clamp(30px, 3.4vw, 44px)/1.08 var(--f-head); color: var(--plum); text-decoration: none; }
+.visit .hours { margin-inline: -14px; }
+.visit .btns { display: flex; gap: 10px; flex-wrap: wrap; }
+.visit .photo { min-height: 420px; }
+
+footer { padding: 28px 0 36px; font-size: 14px; color: var(--muted); background: var(--soft); }
 footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
 
 @media (max-width: 1023px) {
   .nav ul { display: none; }
-  .hero { grid-template-columns: 1fr 42%; }
-  .hero h1 { font-size: clamp(56px, 9.6vw, 100px); }
-  .cols { gap: 0 32px; }
-  .air .lead, .months { grid-column: 1 / span 7; } .air .tall { grid-column: 8 / span 5; }
+  .air .wrap { grid-template-columns: 1fr; }
+  .air .photo { aspect-ratio: 16 / 10; }
+  .salon { grid-template-columns: 1fr 1fr; grid-template-rows: 300px 220px auto; }
+  .salon .photo:nth-child(1) { grid-row: 1; grid-column: 1 / 3; }
+  .coffee { grid-column: 1 / 3; }
 }
 @media (max-width: 767px) {
-  section { padding: 84px 0; }
+  .nav .wrap { height: 62px; }
   .nav .btn { display: none; }
-  .hero { grid-template-columns: 1fr; grid-template-rows: 1fr auto; min-height: calc(100svh - 64px); }
-  .hero .ph { order: -1; min-height: 0; }
-  .hero .txt { padding: 20px 24px calc(20px + env(safe-area-inset-bottom)); gap: 18px; }
-  .hero h1 { font-size: clamp(44px, 13vw, 64px); margin: 0; }
-  .hero .meta { grid-template-columns: 1fr; }
-  .hero .score { display: none; }
-  .hero .meta .btn { width: 100%; }
-  .prices .head, .place .head { display: flex; flex-direction: column; align-items: start; }
-  .cols, .visit .wrap { grid-template-columns: 1fr; }
-  .air .lead, .months, .air .tall { grid-column: 1 / -1; }
-  .air .tall { grid-row: auto; aspect-ratio: 4/3; }
-  .trio { grid-template-columns: 1fr 1fr; }
-  .trio .ph:nth-child(1) { grid-column: 1 / -1; aspect-ratio: 4/3; }
-  .trio .ph:nth-child(2), .trio .ph:nth-child(3) { margin-top: 0; aspect-ratio: 1; }
-  .visit .panel { padding: 0; }
-  .visit .ph { aspect-ratio: 4/3; }
+  .hero { padding-top: 20px; }
+  .hero .wrap { grid-template-columns: 1fr; gap: 24px; }
+  .hero .photo { order: -1; aspect-ratio: 4 / 3; border-radius: 22px 22px 90px 22px; }
+  .hero h1 { font-size: clamp(44px, 12vw, 60px); }
+  .hero .cta .btn { flex: 1 1 100%; }
+  .price-cols, .visit { grid-template-columns: 1fr; }
+  .price-list { padding: 8px; }
+  .price-list li { padding: 14px 14px; }
+  .track { height: 36px; gap: 3px; }
+  .salon { grid-template-rows: 240px 160px auto; gap: 10px; }
+  .visit .info { padding: 24px; }
+  .visit .btns .btn { flex: 1 1 100%; }
+  .visit .photo { min-height: 240px; }
 }
 </style>
 </head>
 <body>
 <a class="skip" href="#main">Przejdź do treści</a>
-<div class="progress" aria-hidden="true"></div>
 <header class="nav">
   <div class="wrap">
-    <a class="logo" href="#top" aria-label="Siejak HAIR, strona główna">Siejak <i>/</i> Hair</a>
-    <nav aria-label="Główna"><ul><li><a class="ul" href="#cennik">Cennik</a></li><li><a class="ul" href="#air-touch">Air Touch</a></li><li><a class="ul" href="#dojazd">Dojazd</a></li></ul></nav>
-    <a class="btn" href="tel:+48733793833">Umów wizytę</a>
+    <a class="logo" href="#top" aria-label="Siejak HAIR, strona główna">Siejak<span>HAIR</span></a>
+    <nav aria-label="Główna"><ul><li><a href="#cennik">Cennik</a></li><li><a href="#air-touch">Air Touch</a></li><li><a href="#dojazd">Dojazd</a></li></ul></nav>
+    <a class="btn btn--sm" href="tel:+48733793833">Umów wizytę</a>
   </div>
 </header>
 
 <main id="main">
   <section class="hero" id="top">
-    <div class="txt">
-      <h1 data-words>Kolor, cięcie i&nbsp;<span class="plq">Air&nbsp;Touch</span> w&nbsp;Śremie</h1>
-      <div class="meta" data-enter>
-        <p class="lead">Salon Michała Siejaka przy Powstańców Wielkopolskich 1. Od wtorku do soboty, od ósmej rano.</p>
-        <a class="btn" href="tel:+48733793833" data-hero-cta>
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.18 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.1 9.9a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-          Umów wizytę: 733 793 833</a>
-        <p class="score">4,7<small>Google · 146 opinii</small></p>
+    <div class="wrap">
+      <div>
+        <h1>Kolor, cięcie i&nbsp;<em>Air&nbsp;Touch</em> w&nbsp;Śremie</h1>
+        <p class="sub">Salon Michała Siejaka przy Powstańców Wielkopolskich 1. Od wtorku do soboty, od ósmej rano.</p>
+        <div class="cta">
+          <a class="btn" href="tel:+48733793833" data-hero-cta><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.18 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.1 9.9a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Umów wizytę: 733 793 833</a>
+          <a class="btn btn--soft" href="#cennik">Zobacz cennik</a>
+        </div>
+        <div class="meta">
+          <span class="rating"><b>4,7</b><span class="stars" role="img" aria-label="4,7 na 5"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg></span>Google · 146 opinii</span>
+          <p class="status" data-status></p>
+        </div>
       </div>
+      <figure class="photo"><img src="img/p1.webp" srcset="img/p1-800.webp 800w, img/p1.webp 1600w" sizes="(max-width: 767px) 100vw, 45vw" alt="Fryzjer układa rude, kręcone włosy klientki" fetchpriority="high"></figure>
     </div>
-    <figure class="ph"><img src="img/p1.webp" srcset="img/p1-800.webp 800w, img/p1.webp 1600w" sizes="(max-width: 767px) 100vw, 38vw" alt="Fryzjer układa rude, kręcone włosy klientki" fetchpriority="high"></figure>
   </section>
 
-  <section class="prices" id="cennik">
+  <section id="cennik" style="padding-top:0">
     <div class="wrap">
-      <div class="head">
-        <h2>Cennik</h2>
-        <p>Cena zależy od długości i gęstości włosów. Kwotę usłyszysz przy konsultacji, zanim cokolwiek nałożymy.</p>
+      <div class="sec-head">
+        <div>
+          <h2>Cennik</h2>
+          <p class="lead">Cena zależy od długości i gęstości włosów. Kwotę usłyszysz przy konsultacji, zanim cokolwiek nałożymy.</p>
+        </div>
       </div>
-      <div class="cols">
-        <ul class="price" data-assumed>
-          <li><span class="n">Strzyżenie damskie<small>mycie i modelowanie w cenie</small></span><span class="p">od 90 zł</span></li>
-          <li><span class="n">Strzyżenie męskie</span><span class="p">od 60 zł</span></li>
-          <li><span class="n">Koloryzacja jednolita</span><span class="p">od 200 zł</span></li>
-          <li><span class="n">Odświeżenie odrostu</span><span class="p">od 160 zł</span></li>
+      <div class="price-cols">
+        <ul class="card price-list rv" data-assumed>
+          <li><span class="n">Strzyżenie damskie<small>mycie i modelowanie w cenie</small></span><span class="p"><small>od</small>90 zł</span></li>
+          <li><span class="n">Strzyżenie męskie</span><span class="p"><small>od</small>60 zł</span></li>
+          <li><span class="n">Koloryzacja jednolita</span><span class="p"><small>od</small>200 zł</span></li>
+          <li><span class="n">Odświeżenie odrostu</span><span class="p"><small>od</small>160 zł</span></li>
         </ul>
-        <ul class="price" data-assumed>
-          <li class="hot"><span class="n">Air Touch<small>z tonowaniem i pielęgnacją</small></span><span class="p">od 550 zł</span></li>
-          <li><span class="n">Balayage</span><span class="p">od 450 zł</span></li>
-          <li><span class="n">Rekonstrukcja włosów</span><span class="p">od 120 zł</span></li>
-          <li><span class="n">Upięcie okolicznościowe</span><span class="p">od 150 zł</span></li>
+        <ul class="card price-list rv" style="--d:1" data-assumed>
+          <li class="hot"><span class="n">Air Touch<small>z tonowaniem i pielęgnacją</small></span><span class="p"><small>od</small>550 zł</span></li>
+          <li><span class="n">Balayage</span><span class="p"><small>od</small>450 zł</span></li>
+          <li><span class="n">Rekonstrukcja włosów</span><span class="p"><small>od</small>120 zł</span></li>
+          <li><span class="n">Upięcie okolicznościowe</span><span class="p"><small>od</small>150 zł</span></li>
         </ul>
       </div>
     </div>
@@ -161,48 +184,58 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
 
   <section class="air" id="air-touch">
     <div class="wrap">
-      <div class="lead">
+      <div>
         <h2>Air Touch, jasny kolor bez twardej linii odrostu</h2>
-        <p>Z każdego pasma wydmuchujemy suszarką krótsze włosy i rozjaśniamy tylko dłuższe. Kolor schodzi od nasady miękko, więc odrost długo nie rzuca się w oczy.</p>
-        <div class="ba" data-inview>
-          <p><span class="mono">Klasyczne pasemka</span><span class="strike">wizyta co 6 tygodni</span></p>
+        <p class="lead">Z każdego pasma wydmuchujemy suszarką krótsze włosy i rozjaśniamy tylko dłuższe. Kolor schodzi od nasady miękko, więc odrost długo nie rzuca się w oczy.</p>
+        <div class="compare rv" aria-label="Porównanie: jak często wracasz do salonu w ciągu roku">
+          <div>
+            <div class="row-h"><b>Air Touch</b><span>3–4 miesiące<small>między wizytami</small></span></div>
+            <div class="track at" aria-hidden="true"><i style="--w:2.53;--k:0"></i><i style="--w:2.53;--k:1"></i><i style="--w:2.53;--k:2"></i><i style="--w:1.08;--k:3"></i></div>
+          </div>
+          <div>
+            <div class="row-h"><b>Klasyczne pasemka</b><span>6 tygodni<small>między wizytami</small></span></div>
+            <div class="track" aria-hidden="true"><i style="--k:0"></i><i style="--k:1"></i><i style="--k:2"></i><i style="--k:3"></i><i style="--k:4"></i><i style="--k:5"></i><i style="--k:6"></i><i style="--k:7"></i><i style="--w:.67;--k:8"></i></div>
+          </div>
+          <div class="scale" aria-hidden="true"><span>styczeń</span><span>lipiec</span><span>grudzień</span></div>
+        </div>
+        <p class="note">Jeden pasek to czas od wizyty do wizyty w ciągu roku.</p>
+      </div>
+      <figure class="photo rv" style="--d:1"><img src="img/p5.webp" srcset="img/p5-800.webp 800w, img/p5.webp 1600w" sizes="(max-width: 1023px) 100vw, 36vw" alt="Długie, falowane włosy rozjaśnione od nasady do końcówek" loading="lazy"></figure>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="sec-head"><h2>Salon przy Powstańców</h2></div>
+      <div class="salon">
+        <figure class="photo rv"><img src="img/p7.webp" srcset="img/p7-800.webp 800w, img/p7.webp 1600w" sizes="(max-width: 1023px) 100vw, 40vw" alt="Fryzjer nakłada farbę na pasmo włosów na folii" loading="lazy"></figure>
+        <figure class="photo rv" style="--d:1"><img src="img/p2-800.webp" alt="Mycie włosów przy umywalce" loading="lazy"></figure>
+        <figure class="photo rv" style="--d:2"><img src="img/p4-800.webp" alt="Stylistka kręci włosy lokówką" loading="lazy"></figure>
+        <div class="card coffee rv" style="--d:1" >
+          <b>Kawa przy koloryzacji</b>
+          <p>Przy dłuższej koloryzacji dostaniesz kawę. Jesienią bywa dyniowe latte, które klientki wspominają w opiniach.</p>
         </div>
       </div>
-      <figure class="ph tall"><img src="img/p5.webp" srcset="img/p5-800.webp 800w, img/p5.webp 1600w" sizes="(max-width: 767px) 100vw, 40vw" alt="Długie, falowane włosy rozjaśnione od nasady do końcówek" loading="lazy"></figure>
-      <p class="months">3–4<small>miesiące do kolejnej wizyty po Air Touch</small></p>
     </div>
   </section>
 
-  <section class="place">
-    <div class="wrap">
-      <div class="head">
-        <h2>Salon przy Powstańców</h2>
-        <p>Przy dłuższej koloryzacji dostaniesz kawę. Jesienią bywa dyniowe latte, które klientki wspominają w opiniach.</p>
-      </div>
-      <div class="trio">
-        <figure class="ph"><img src="img/p7.webp" srcset="img/p7-800.webp 800w, img/p7.webp 1600w" sizes="(max-width: 767px) 100vw, 40vw" alt="Fryzjer nakłada farbę na pasmo włosów na folii" loading="lazy"></figure>
-        <figure class="ph"><img src="img/p2-800.webp" alt="Mycie włosów przy umywalce" loading="lazy"></figure>
-        <figure class="ph"><img src="img/p4-800.webp" alt="Stylistka kręci włosy lokówką" loading="lazy"></figure>
-      </div>
-    </div>
-  </section>
-
-  <section class="visit" id="dojazd">
-    <div class="wrap">
-      <div class="panel">
+  <section id="dojazd" style="padding-top:0">
+    <div class="wrap visit">
+      <div class="card info rv">
         <h2>Dojazd</h2>
-        <a class="street ul" href="https://www.google.com/maps/search/?api=1&query=Siejak+HAIR+%C5%9Arem">Powstańców Wielkopolskich 1</a>
-        <table class="hours">
-          <tr data-days="2,3,4,5"><td>Wtorek – piątek</td><td>8:00 – 20:00</td></tr>
-          <tr data-days="6"><td>Sobota</td><td>8:00 – 16:00</td></tr>
-          <tr data-days="0,1"><td>Niedziela, poniedziałek</td><td>zamknięte</td></tr>
-        </table>
+        <a class="street" href="https://www.google.com/maps/search/?api=1&query=Siejak+HAIR+%C5%9Arem">Powstańców Wielkopolskich 1</a>
+        <ul class="hours">
+          <li data-days="2,3,4,5" data-open="08:00-20:00"><span>Wtorek – piątek</span><span>8:00 – 20:00</span></li>
+          <li data-days="6" data-open="08:00-16:00"><span>Sobota</span><span>8:00 – 16:00</span></li>
+          <li data-days="0,1"><span>Niedziela, poniedziałek</span><span>zamknięte</span></li>
+        </ul>
+        <p class="status" data-status></p>
         <div class="btns">
-          <a class="btn" href="tel:+48733793833">Zadzwoń: 733 793 833</a>
-          <a class="btn btn--line" href="https://www.google.com/maps/dir/?api=1&destination=Siejak+HAIR+%C5%9Arem">Wyznacz trasę</a>
+          <a class="btn" href="tel:+48733793833"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.18 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.1 9.9a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Zadzwoń: 733 793 833</a>
+          <a class="btn btn--soft" href="https://www.google.com/maps/dir/?api=1&destination=Siejak+HAIR+%C5%9Arem"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg> Wyznacz trasę</a>
         </div>
       </div>
-      <figure class="ph"><img src="img/p3-800.webp" alt="Nakładanie odżywki na długie włosy przy myjni" loading="lazy"></figure>
+      <figure class="photo fill rv" style="--d:1"><img src="img/p6.webp" srcset="img/p6-800.webp 800w, img/p6.webp 1600w" sizes="(max-width: 767px) 100vw, 50vw" alt="Wnętrze salonu: rząd foteli i luster pod lampami" loading="lazy"></figure>
     </div>
   </section>
 </main>
@@ -216,7 +249,7 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
 
 <nav class="actionbar" aria-label="Szybki kontakt">
   <a class="btn" href="tel:+48733793833">Zadzwoń</a>
-  <a class="btn btn--line" href="https://www.google.com/maps/dir/?api=1&destination=Siejak+HAIR+%C5%9Arem">Trasa</a>
+  <a class="btn btn--soft" href="https://www.google.com/maps/dir/?api=1&destination=Siejak+HAIR+%C5%9Arem">Trasa</a>
 </nav>
 <script src="../shared/base.js"></script>
 </body>

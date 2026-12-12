@@ -1,60 +1,65 @@
-// Shared behaviour: word-by-word h1, character scramble, strikes drawn in view, today's hours, scroll progress, phone bar.
+// Wspólne zachowanie: dzisiejszy dzień w godzinach, status „Teraz otwarte”, pojawianie się przy przewijaniu, pasek na telefonie.
+//
+// Godziny w HTML:  <ul class="hours"><li data-days="1,2,3,4,5" data-open="08:00-20:00">…</li> … </ul>
+//   data-days: 0 = niedziela … 6 = sobota; brak data-open = zamknięte.
+//   Zamknięcie wcześniej niż otwarcie (np. 12:00-01:00) oznacza pracę po północy.
+// Status:          <p class="status" data-status></p>  (wypełniany na podstawie pierwszej listy .hours na stronie)
 (() => {
-  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.documentElement.classList.add('js');
+  const now = new Date();
+  const day = now.getDay();
 
-  // [data-words]: wrap each word of text nodes so they enter one by one (keeps inner markup like .plq)
-  if (!still) document.querySelectorAll('[data-words]').forEach(el => {
-    let i = 0;
-    const walk = n => [...n.childNodes].forEach(c => {
-      if (c.nodeType === 3) {
-        const f = document.createDocumentFragment();
-        c.textContent.split(/([ \t\n]+)/).forEach(t => { // split on plain spaces only, so &nbsp; keeps words together
-          if (!t) return;
-          if (/^[ \t\n]+$/.test(t)) return f.append(t);
-          const s = document.createElement('span'); s.className = 'w'; s.style.setProperty('--i', i++); s.textContent = t; f.append(s);
-        });
-        c.replaceWith(f);
-      } else if (c.nodeType === 1 && !c.matches('.plq,.brk,.strike')) walk(c);
-      else if (c.nodeType === 1) { c.classList.add('w'); c.style.setProperty('--i', i++); }
+  // 1. dziś w godzinach
+  const hoursLists = document.querySelectorAll('.hours');
+  hoursLists.forEach(ul => ul.querySelectorAll('li[data-days]').forEach(li => {
+    if (li.dataset.days.split(',').map(Number).includes(day)) li.classList.add('today');
+  }));
+
+  // 2. status otwarcia
+  const src = hoursLists[0];
+  if (src) {
+    const plan = {}; // dzień -> [otwarcie, zamknięcie] w minutach (zamknięcie może być > 1440)
+    const min = t => { const [h, m] = t.split(':').map(Number); return h * 60 + m; };
+    src.querySelectorAll('li[data-days]').forEach(li => {
+      if (!li.dataset.open) return;
+      const [o, c] = li.dataset.open.split('-').map(min);
+      li.dataset.days.split(',').map(Number).forEach(d => { plan[d] = [o, c <= o ? c + 1440 : c]; });
     });
-    walk(el);
-  });
-
-  // [data-scramble]: random characters settle into the real word once
-  const pool = 'ABCDEFGHIJKLMNOPRSTUWZŁŚŻĆ0123456789#%&@';
-  const scramble = el => {
-    const final = el.textContent; let t = 0;
-    const id = setInterval(() => {
-      t++;
-      el.textContent = [...final].map((ch, k) => ch === ' ' || k < t / 2 ? ch : pool[Math.random() * pool.length | 0]).join('');
-      if (t / 2 >= final.length) { clearInterval(id); el.textContent = final; }
-    }, 28);
-  };
-
-  // in view: strikes draw, scrambles run (each once)
-  const io = 'IntersectionObserver' in window && new IntersectionObserver(es => es.forEach(e => {
-    if (!e.isIntersecting) return;
-    e.target.classList.add('in');
-    if (e.target.hasAttribute('data-scramble') && !still) scramble(e.target);
-    io.unobserve(e.target);
-  }), { threshold: .6 });
-  document.querySelectorAll('.strike, [data-scramble], [data-inview]').forEach(el => io ? io.observe(el) : el.classList.add('in'));
-
-  // today in the hours table (0 = niedziela)
-  const day = new Date().getDay();
-  document.querySelectorAll('.hours tr[data-days]').forEach(tr => {
-    if (tr.dataset.days.split(',').map(Number).includes(day)) tr.classList.add('today');
-  });
-
-  // scroll progress line
-  const bar = document.querySelector('.progress');
-  if (bar) {
-    const set = () => bar.style.setProperty('--p', scrollY / Math.max(1, document.documentElement.scrollHeight - innerHeight));
-    addEventListener('scroll', set, { passive: true }); set();
+    const fmt = m => { m %= 1440; return `${Math.floor(m / 60)}:${String(m % 60).padStart(2, '0')}`; };
+    const naDzien = ['w niedzielę', 'w poniedziałek', 'we wtorek', 'w środę', 'w czwartek', 'w piątek', 'w sobotę'];
+    const t = now.getHours() * 60 + now.getMinutes();
+    let open = null;
+    if (plan[day] && t >= plan[day][0] && t < plan[day][1]) open = plan[day][1];
+    const prev = (day + 6) % 7; // po północy: wczorajsza zmiana jeszcze trwa
+    if (!open && plan[prev] && plan[prev][1] > 1440 && t < plan[prev][1] - 1440) open = plan[prev][1];
+    let text;
+    if (open) text = `Teraz otwarte, do ${fmt(open)}`;
+    else {
+      let when = '';
+      if (plan[day] && t < plan[day][0]) when = `dziś o ${fmt(plan[day][0])}`;
+      else for (let k = 1; k <= 7; k++) {
+        const d = (day + k) % 7;
+        if (plan[d]) { when = `${k === 1 ? 'jutro' : naDzien[d]} o ${fmt(plan[d][0])}`; break; }
+      }
+      text = `Teraz zamknięte${when ? `, otwieramy ${when}` : ''}`;
+    }
+    document.querySelectorAll('[data-status]').forEach(el => { el.textContent = text; el.classList.toggle('is-open', !!open); });
   }
 
-  // phone bar appears once the hero button has scrolled away
-  const ab = document.querySelector('.actionbar'), cta = document.querySelector('[data-hero-cta]');
-  if (ab && cta && 'IntersectionObserver' in window)
-    new IntersectionObserver(([e]) => ab.classList.toggle('on', !e.isIntersecting && e.boundingClientRect.top < 0)).observe(cta);
+  // 3. pojawianie się przy przewijaniu
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const rv = document.querySelectorAll('.rv');
+  if (still || !('IntersectionObserver' in window)) rv.forEach(el => el.classList.add('in'));
+  else {
+    const io = new IntersectionObserver(es => es.forEach(e => {
+      if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+    }), { rootMargin: '0px 0px -8% 0px' });
+    rv.forEach(el => io.observe(el));
+  }
+
+  // 4. pasek na telefonie pojawia się, gdy przycisk z pierwszego ekranu zniknie z widoku
+  const bar = document.querySelector('.actionbar'), cta = document.querySelector('[data-hero-cta]');
+  if (bar && cta && 'IntersectionObserver' in window)
+    new IntersectionObserver(([e]) => bar.classList.toggle('on', !e.isIntersecting && e.boundingClientRect.top < 0)).observe(cta);
+  else if (bar) bar.classList.add('on');
 })();

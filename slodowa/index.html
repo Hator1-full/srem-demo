@@ -10,10 +10,11 @@
 <meta property="og:description" content="Plac 20 Października 18. W piątek i sobotę otwarte do 1:00.">
 <meta property="og:image" content="img/p5.webp">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#1A35E8">
+<meta name="theme-color" content="#1846C7">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=Space+Mono:wght@700&display=swap&subset=latin-ext" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Titan+One&family=Rubik:wght@400;500;600;700&display=swap&subset=latin-ext" rel="stylesheet">
 <link rel="stylesheet" href="../shared/base.css">
+<script>document.documentElement.classList.add('js')</script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Restaurant","name":"Słodowa bar","servesCuisine":"Burgery","telephone":"+48537101774",
 "address":{"@type":"PostalAddress","streetAddress":"plac 20 Października 18","postalCode":"63-100","addressLocality":"Śrem","addressCountry":"PL"},
@@ -21,198 +22,225 @@
 "aggregateRating":{"@type":"AggregateRating","ratingValue":"4.7","reviewCount":"132"}}
 </script>
 <style>
-:root { --bg:#1A35E8; --surface:#142BC4; --ink:#FFF3DB; --muted:#C3CBFF; --line:rgb(255 243 219 / .28); --accent:#FFE14A; --on-accent:#1A35E8;
-  --f-display:"Bricolage Grotesque", system-ui, sans-serif; --f-text:"Bricolage Grotesque", system-ui, sans-serif; --f-mono:"Space Mono", monospace;
-  --btn-shadow: #0B1A8C; --grain: .12; }
-body { font-variation-settings: "opsz" 14; }
-h2 { font: 800 clamp(46px, 6vw, 96px)/.9 var(--f-display); font-variation-settings: "opsz" 96, "wdth" 75; text-transform: uppercase; letter-spacing: -.02em; }
-.nav { position: sticky; top: 0; z-index: 60; background: var(--bg); border-bottom: 2px solid var(--ink); }
-.nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 66px; gap: 24px; }
-.logo { font: 800 26px/1 var(--f-display); font-variation-settings: "opsz" 96, "wdth" 75; text-transform: uppercase; text-decoration: none; letter-spacing: -.01em; }
-.nav ul { display: flex; gap: 28px; font-weight: 600; }
-.nav .btn { min-height: 44px; }
-section { padding: 120px 0; }
+:root { --bg:#F3F5FB; --surface:#FFFFFF; --soft:#E6EBF8; --ink:#0E1C45; --muted:#55607E;
+  --blue:#1846C7; --blue-dark:#10318F; --accent:#FFD23F; --accent-hover:#FFC60A; --on-accent:#0E1C45; --accent-soft:#E3EAFB; --on-soft:#1846C7;
+  --shadow: 0 1px 2px rgb(14 28 69 / .06), 0 12px 28px -14px rgb(14 28 69 / .22); --shadow-hover: 0 2px 4px rgb(14 28 69 / .07), 0 22px 40px -16px rgb(14 28 69 / .3);
+  --f-head:"Titan One", Impact, sans-serif; --f-text:"Rubik", system-ui, sans-serif; --f-btn:"Rubik", system-ui, sans-serif;
+  --r: 18px; --r-btn: 14px; }
+h2 { font: 400 clamp(36px, 4.4vw, 56px)/1.05 var(--f-head); letter-spacing: 0; }
+h3 { font: 600 19px/1.3 var(--f-text); }
+section { padding: clamp(72px, 9vw, 112px) 0; }
+.lead { color: var(--muted); font-size: 18px; max-width: 32em; margin-top: 14px; }
 
-/* hero: headline with photographs set inside the line */
-.hero { padding: 40px 0 48px; min-height: calc(100svh - 66px); display: flex; }
-.hero .wrap { display: flex; flex-direction: column; justify-content: space-between; gap: 32px; }
-.hero h1 { font: 800 clamp(64px, 10.6vw, 172px)/.84 var(--f-display); font-variation-settings: "opsz" 96, "wdth" 75; text-transform: uppercase; letter-spacing: -.03em; }
-.inl { display: inline-block; vertical-align: -.06em; height: .78em; width: 1.5em; overflow: hidden; margin: 0 .04em; }
-.inl img { width: 100%; height: 100%; object-fit: cover; transition: transform .6s ease; }
-.inl:hover img { transform: scale(1.06); }
-.hero .bottom { display: flex; justify-content: space-between; align-items: end; gap: 32px; flex-wrap: wrap; }
-.hero .lead { font-size: 21px; line-height: 1.45; max-width: 26em; }
-.hero .cta { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
-.badge { width: 148px; height: 148px; border-radius: 50%; background: var(--accent); color: var(--on-accent); display: grid; place-content: center; text-align: center;
-  font: 800 34px/.9 var(--f-display); font-variation-settings: "opsz" 96, "wdth" 75; text-transform: uppercase; }
-.badge small { font: 700 11px/1.3 var(--f-mono); letter-spacing: .06em; }
-.hero .m-ph { order: 2; flex: 1; min-height: 200px; }
-.hero .m-ph img { position: absolute; inset: 0; object-position: 50% 55%; }
-.hero .bottom { order: 3; }
+.nav { position: sticky; top: 0; z-index: 60; background: var(--blue); color: #fff; }
+.nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 70px; gap: 24px; }
+.logo { font: 400 30px/1 var(--f-head); text-decoration: none; }
+.logo span { color: var(--accent); }
+.nav ul { display: flex; gap: 4px; margin-left: auto; }
+.nav ul a { display: block; padding: 10px 14px; border-radius: 10px; font-weight: 500; text-decoration: none; transition: background-color .2s; }
+.nav ul a:hover { background: rgb(255 255 255 / .14); }
 
-/* menu board */
-.menu .head { display: flex; justify-content: space-between; align-items: end; gap: 32px; margin-bottom: 56px; }
-.menu .head p { color: var(--muted); max-width: 24em; }
-.menu .grid { display: grid; grid-template-columns: repeat(12, 1fr); gap: 24px; align-items: start; }
-.group { grid-column: span 4; }
-.group h3 { font: 700 13px/1 var(--f-mono); text-transform: uppercase; letter-spacing: .1em; color: var(--accent); margin-bottom: 16px; }
-.group li { display: flex; align-items: baseline; gap: 10px; padding: 14px 0; border-bottom: 2px dashed var(--line); }
-.group li b { font: 800 26px/1.05 var(--f-display); font-variation-settings: "opsz" 48, "wdth" 85; text-transform: uppercase; }
-.group li small { display: block; font-size: 15px; color: var(--muted); font-weight: 400; }
-.group li span:first-child { flex: 1; }
-.group li .p { font: 700 18px/1 var(--f-mono); white-space: nowrap; }
-.menu .ph1 { grid-column: span 4; aspect-ratio: 3/4; }
-.menu .ph1 img { object-position: 50% 30%; }
+/* hero */
+.hero { background: var(--blue); color: #fff; padding: clamp(28px, 4vw, 56px) 0 clamp(56px, 7vw, 96px); overflow: hidden; }
+.hero .wrap { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(28px, 4vw, 56px); align-items: center; }
+.hero h1 { font: 400 clamp(50px, 6.6vw, 92px)/1 var(--f-head); }
+.hero h1 span { color: var(--accent); }
+.hero .lead { color: #DCE4FF; font-size: 19px; }
+.hero .cta { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 30px; }
+.hero .meta { display: flex; gap: 12px 28px; flex-wrap: wrap; align-items: center; margin-top: 26px; font-size: 15px; color: #DCE4FF; }
+.hero .rating b { color: #fff; }
+.hero .status { color: #fff; }
+.hero .pic { position: relative; }
+.hero .photo { aspect-ratio: 5 / 4; box-shadow: 0 30px 60px -30px rgb(0 0 0 / .6); }
+.late { position: absolute; left: -22px; bottom: -22px; background: var(--accent); color: var(--on-accent); border-radius: 18px; padding: 16px 20px 14px; box-shadow: var(--shadow); transform: rotate(-4deg); }
+.late small { display: block; font-weight: 600; font-size: 14px; }
+.late b { font: 400 40px/1 var(--f-head); }
 
-/* how ordering works: three giant numbers */
-.how { background: var(--accent); color: var(--on-accent); --line: rgb(26 53 232 / .3); --muted: #3446C9; }
-.how .wrap { display: grid; grid-template-columns: 5fr 7fr; gap: 48px; align-items: center; }
-.how .ph { aspect-ratio: 4/5; }
-.steps { margin-top: 40px; }
-.steps li { display: grid; grid-template-columns: 96px 1fr; gap: 16px; align-items: baseline; padding: 18px 0; border-top: 2px solid var(--line); }
-.steps .n { font: 800 72px/.8 var(--f-display); font-variation-settings: "opsz" 96, "wdth" 75; }
-.steps b { display: block; font: 800 28px/1.05 var(--f-display); font-variation-settings: "opsz" 48, "wdth" 85; text-transform: uppercase; }
-.steps p { font-size: 18px; margin-top: 4px; }
+/* menu z zakładkami */
+.menu-head { display: flex; justify-content: space-between; align-items: end; gap: 20px 40px; flex-wrap: wrap; margin-bottom: 28px; }
+.tabs { display: inline-flex; gap: 4px; padding: 5px; border-radius: 16px; background: var(--soft); }
+.tabs button { min-height: 48px; padding: 0 22px; border: 0; border-radius: 12px; background: transparent; font: 600 16px/1 var(--f-text); color: var(--muted); cursor: pointer; transition: background-color .2s, color .2s, box-shadow .2s; }
+.tabs button:hover { color: var(--ink); }
+.tabs button[aria-selected="true"] { background: #fff; color: var(--ink); box-shadow: 0 1px 3px rgb(14 28 69 / .16); }
+.menu-body { display: grid; grid-template-columns: 1.3fr 1fr; gap: 20px; align-items: stretch; }
+.panel { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; align-content: start; }
+.panel[hidden] { display: none; }
+.dish { padding: 22px; display: flex; flex-direction: column; gap: 6px; min-height: 140px; }
+.dish small { color: var(--muted); font-size: 15px; }
+.dish .p { margin-top: auto; padding-top: 12px; font: 400 30px/1 var(--f-head); color: var(--blue); }
+.menu-body .photo { min-height: 320px; }
+.menu-note { color: var(--muted); font-size: 15px; margin-top: 18px; }
 
-/* pair of photographs */
-.pair .head { display: flex; justify-content: space-between; align-items: end; gap: 32px; margin-bottom: 48px; }
-.pair .head p { max-width: 26em; color: var(--muted); font-size: 19px; }
-.pair .two { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
-.pair .ph { aspect-ratio: 4/3; }
+/* jak zamawiać */
+.how { display: grid; grid-template-columns: 1fr 1.15fr; gap: clamp(28px, 4vw, 56px); align-items: center; }
+.how .photo { aspect-ratio: 4 / 5; }
+.steps { display: grid; gap: 12px; margin-top: 28px; }
+.step { display: flex; gap: 16px; align-items: flex-start; padding: 20px 22px; }
+.step .ic { width: 46px; height: 46px; border-radius: 12px; background: var(--accent); color: var(--on-accent); display: grid; place-items: center; flex: none; }
+.step .ic svg { width: 22px; height: 22px; }
+.step p { color: var(--muted); margin-top: 2px; }
 
-/* visit */
-.visit .street { display: block; font: 800 clamp(56px, 9vw, 150px)/.85 var(--f-display); font-variation-settings: "opsz" 96, "wdth" 75; text-transform: uppercase; letter-spacing: -.03em; text-decoration: none; margin: 24px 0 56px; }
-.visit .cols { display: grid; grid-template-columns: 5fr 4fr 3fr; gap: 48px; align-items: start; }
-.visit .hours { font-size: 18px; }
-.visit .tel { font: 800 34px/1 var(--f-display); text-decoration: none; }
-.visit .mono { color: var(--muted); display: block; margin-bottom: 12px; }
-footer { padding: 24px 0 32px; border-top: 2px solid var(--ink); font-size: 13px; color: var(--muted); }
+/* do późna */
+.night { background: var(--blue-dark); color: #fff; }
+.night .lead { color: #C9D4FA; }
+.night .head { display: flex; justify-content: space-between; align-items: end; gap: 20px 40px; flex-wrap: wrap; margin-bottom: 36px; }
+.night h2 span { color: var(--accent); }
+.two { display: grid; grid-template-columns: 1.4fr 1fr; gap: 16px; height: clamp(280px, 34vw, 460px); }
+
+/* dojazd */
+.visit { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.visit .info { padding: 36px; display: flex; flex-direction: column; gap: 22px; }
+.visit .street { font: 400 clamp(34px, 3.8vw, 48px)/1.02 var(--f-head); color: var(--blue); text-decoration: none; }
+.visit .hours { margin-inline: -14px; font-size: 17px; }
+.visit .tel { display: flex; flex-direction: column; text-decoration: none; padding: 16px 18px; border-radius: 14px; background: var(--soft); }
+.visit .tel small { color: var(--muted); font-size: 14px; }
+.visit .tel b { font: 400 32px/1.1 var(--f-head); color: var(--ink); }
+.visit .btns { display: flex; gap: 10px; flex-wrap: wrap; }
+.visit .hours-card { padding: 36px; display: flex; flex-direction: column; gap: 18px; }
+
+footer { padding: 28px 0 36px; font-size: 14px; color: #C9D4FA; background: var(--blue-dark); }
 footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
 
 @media (max-width: 1023px) {
   .nav ul { display: none; }
-  .group { grid-column: span 6; } .menu .ph1 { grid-column: span 6; }
-  .how .wrap { grid-template-columns: 1fr 1fr; }
-  .visit .cols { grid-template-columns: 1fr 1fr; }
+  .menu-body, .how, .visit { grid-template-columns: 1fr; }
+  .menu-body .photo { min-height: 260px; }
+  .how .photo { aspect-ratio: 16 / 10; }
 }
 @media (max-width: 767px) {
-  section { padding: 84px 0; }
+  .nav .wrap { height: 62px; }
   .nav .btn { display: none; }
-  .hero { padding: 0 0 calc(20px + env(safe-area-inset-bottom)); }
-  .hero .wrap { gap: 20px; }
-  .hero .m-ph { order: -1; margin: 0 -24px; min-height: 34vh; }
-  .hero h1 { font-size: clamp(50px, 15vw, 72px); }
-  .hero .inl { display: none; }
-  .hero .lead { font-size: 18px; }
-  .badge { display: none; }
-  .hero .cta { display: grid; width: 100%; }
-  .menu .head, .pair .head { flex-direction: column; align-items: start; }
-  .group, .menu .ph1 { grid-column: 1 / -1; }
-  .how .wrap, .pair .two, .visit .cols { grid-template-columns: 1fr; }
-  .how .ph { aspect-ratio: 4/3; }
-  .steps li { grid-template-columns: 64px 1fr; } .steps .n { font-size: 52px; }
+  .hero .wrap { grid-template-columns: 1fr; gap: 28px; }
+  .hero .pic { order: -1; }
+  .hero .photo { aspect-ratio: 16 / 11; }
+  .late { left: auto; right: 12px; bottom: -18px; padding: 12px 16px 10px; }
+  .late b { font-size: 32px; }
+  .hero .cta .btn { flex: 1 1 100%; }
+  .tabs { display: flex; width: 100%; }
+  .tabs button { flex: 1; }
+  .panel { grid-template-columns: 1fr; gap: 10px; }
+  .dish { min-height: 0; display: grid; grid-template-columns: 1fr auto; gap: 2px 16px; align-items: center; padding: 18px 20px; }
+  .dish .p { grid-column: 2; grid-row: 1 / 3; padding: 0; font-size: 28px; }
+  .menu-body .photo { display: none; }
+  .two { grid-template-columns: 1fr; height: auto; }
+  .two .photo { aspect-ratio: 16 / 11; }
+  .visit .info, .visit .hours-card { padding: 24px; }
+  .visit .btns .btn { flex: 1 1 100%; }
 }
 </style>
 </head>
 <body>
 <a class="skip" href="#main">Przejdź do treści</a>
-<div class="grain" aria-hidden="true"></div>
-<div class="progress" aria-hidden="true"></div>
 <header class="nav">
   <div class="wrap">
-    <a class="logo" href="#top" aria-label="Słodowa bar, strona główna">Słodowa bar</a>
-    <nav aria-label="Główna"><ul><li><a class="ul" href="#menu">Menu</a></li><li><a class="ul" href="#jak">Jak zamawiać</a></li><li><a class="ul" href="#dojazd">Dojazd</a></li></ul></nav>
-    <a class="btn" href="tel:+48537101774">Zamów na wynos</a>
+    <a class="logo" href="#top" aria-label="Słodowa bar, strona główna">Słodowa <span>bar</span></a>
+    <nav aria-label="Główna"><ul><li><a href="#menu">Menu</a></li><li><a href="#jak">Jak zamawiać</a></li><li><a href="#dojazd">Dojazd</a></li></ul></nav>
+    <a class="btn btn--sm" href="tel:+48537101774"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.18 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.1 9.9a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Zamów na wynos</a>
   </div>
 </header>
 
 <main id="main">
   <section class="hero" id="top">
     <div class="wrap">
-      <figure class="ph m-ph"><img src="img/p5-800.webp" alt="Burger z bekonem i serem obok frytek" fetchpriority="high"></figure>
-      <h1 data-words>Burgery <span class="inl" aria-hidden="true"><img src="img/p4-800.webp" alt=""></span> na rynku w&nbsp;Śremie</h1>
-      <div class="bottom" data-enter>
+      <div>
+        <h1>Burgery <span>na rynku</span> w&nbsp;Śremie</h1>
         <p class="lead">Słodowa bar, plac 20 Października 18. Burgery i frytki na miejscu albo na wynos. 4,7 w Google ze 132 opinii.</p>
         <div class="cta">
-          <a class="btn" href="tel:+48537101774" data-hero-cta>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.18 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.1 9.9a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-            Zamów na wynos: 537 101 774</a>
-          <a class="btn btn--line" href="#menu">Zobacz menu</a>
+          <a class="btn" href="tel:+48537101774" data-hero-cta><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.18 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.1 9.9a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Zamów na wynos: 537 101 774</a>
+          <a class="btn btn--light" href="#menu">Zobacz menu</a>
         </div>
-        <p class="badge" aria-label="W piątek i sobotę otwarte do pierwszej w nocy"><small>Pt i sob</small>do 1:00</p>
+        <div class="meta">
+          <span class="rating"><b>4,7</b><span class="stars" role="img" aria-label="4,7 na 5"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg></span>132 opinie w Google</span>
+          <p class="status" data-status></p>
+        </div>
+      </div>
+      <div class="pic">
+        <figure class="photo"><img src="img/p5.webp" srcset="img/p5-800.webp 800w, img/p5.webp 1600w" sizes="(max-width: 767px) 100vw, 48vw" alt="Burger z bekonem i serem obok frytek" fetchpriority="high"></figure>
+        <p class="late" aria-label="W piątek i sobotę otwarte do pierwszej w nocy"><small>Pt i sob</small><b>do 1:00</b></p>
       </div>
     </div>
   </section>
 
-  <section class="menu" id="menu">
+  <section id="menu">
     <div class="wrap">
-      <div class="head">
-        <h2>Menu</h2>
-        <p>Stali goście piszą w opiniach o świeżych, soczystych burgerach i o tym, że długo się nie czeka.</p>
+      <div class="menu-head">
+        <div>
+          <h2>Menu</h2>
+          <p class="lead">Stali goście piszą w opiniach o świeżych, soczystych burgerach i o tym, że długo się nie czeka.</p>
+        </div>
+        <div class="tabs" role="tablist" aria-label="Menu">
+          <button type="button" role="tab" id="t-burgery" aria-controls="p-burgery" aria-selected="true">Burgery</button>
+          <button type="button" role="tab" id="t-dodatki" aria-controls="p-dodatki" aria-selected="false" tabindex="-1">Do tego</button>
+        </div>
       </div>
-      <div class="grid">
-        <div class="group" data-assumed>
-          <h3>Burgery</h3>
-          <ul>
-            <li><span><b>Klasyk</b><small>wołowina, cheddar, ogórek, cebula</small></span><span class="p">29 zł</span></li>
-            <li><span><b>Bekon BBQ</b><small>bekon, sos BBQ, krążki cebulowe</small></span><span class="p">36 zł</span></li>
-            <li><span><b>Jalapeño</b><small>pikantny majonez, jalapeño, pepper jack</small></span><span class="p">35 zł</span></li>
-            <li><span><b>Smash podwójny</b><small>dwa cienkie kotlety, dwa plastry sera</small></span><span class="p">38 zł</span></li>
+      <div class="menu-body">
+        <div>
+          <ul class="panel" id="p-burgery" role="tabpanel" aria-labelledby="t-burgery" data-assumed>
+            <li class="card dish"><h3>Klasyk</h3><small>wołowina, cheddar, ogórek, cebula</small><span class="p">29 zł</span></li>
+            <li class="card dish"><h3>Bekon BBQ</h3><small>bekon, sos BBQ, krążki cebulowe</small><span class="p">36 zł</span></li>
+            <li class="card dish"><h3>Jalapeño</h3><small>pikantny majonez, jalapeño, pepper jack</small><span class="p">35 zł</span></li>
+            <li class="card dish"><h3>Smash podwójny</h3><small>dwa cienkie kotlety, dwa plastry sera</small><span class="p">38 zł</span></li>
+          </ul>
+          <ul class="panel" id="p-dodatki" role="tabpanel" aria-labelledby="t-dodatki" hidden data-assumed>
+            <li class="card dish"><h3>Frytki</h3><small>grube, z solą morską</small><span class="p">12 zł</span></li>
+            <li class="card dish"><h3>Frytki z serem</h3><small>sos serowy, bekon, szczypiorek</small><span class="p">18 zł</span></li>
+            <li class="card dish"><h3>Krążki cebulowe</h3><small>8 sztuk, sos czosnkowy</small><span class="p">14 zł</span></li>
+            <li class="card dish"><h3>Lemoniada</h3><small>0,5 l</small><span class="p">12 zł</span></li>
           </ul>
         </div>
-        <div class="group" data-assumed>
-          <h3>Do tego</h3>
-          <ul>
-            <li><span><b>Frytki</b><small>grube, z solą morską</small></span><span class="p">12 zł</span></li>
-            <li><span><b>Frytki z serem</b><small>sos serowy, bekon, szczypiorek</small></span><span class="p">18 zł</span></li>
-            <li><span><b>Krążki cebulowe</b><small>8 sztuk, sos czosnkowy</small></span><span class="p">14 zł</span></li>
-            <li><span><b>Lemoniada</b><small>0,5 l</small></span><span class="p">12 zł</span></li>
-          </ul>
-        </div>
-        <figure class="ph ph1"><img src="img/p3-800.webp" alt="Trzy burgery na drewnianej desce" loading="lazy"></figure>
+        <figure class="photo fill rv"><img src="img/p3-800.webp" alt="Trzy burgery na drewnianej desce" loading="lazy" style="object-position:50% 45%"></figure>
       </div>
     </div>
   </section>
 
-  <section class="how" id="jak">
-    <div class="wrap">
-      <figure class="ph"><img src="img/p1-800.webp" alt="Taca z mini burgerami i skrzydełkami" loading="lazy"></figure>
+  <section id="jak" style="padding-top:0">
+    <div class="wrap how">
+      <figure class="photo rv"><img src="img/p1-800.webp" alt="Taca z mini burgerami i skrzydełkami" loading="lazy"></figure>
       <div>
         <h2>Zamawiasz przy barze</h2>
         <ol class="steps">
-          <li><span class="n">1</span><div><b>Siadasz i dostajesz menu</b><p>Wybierasz bez pośpiechu.</p></div></li>
-          <li><span class="n">2</span><div><b>Zamawiasz i płacisz przy barze</b><p>Wydajemy szybko, nawet w piątek wieczorem.</p></div></li>
-          <li><span class="n">3</span><div><b>Burger przychodzi do stolika</b><p>Na wynos dzwonisz wcześniej i odbierasz gotowe.</p></div></li>
+          <li class="card step rv"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h12a2 2 0 0 1 2 2v14H6a2 2 0 0 1-2-2z"/><path d="M8 9h6M8 13h6"/></svg></span><div><h3>Siadasz i dostajesz menu</h3><p>Wybierasz bez pośpiechu.</p></div></li>
+          <li class="card step rv" style="--d:1"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="6" width="20" height="13" rx="2"/><path d="M2 10h20M6 15h4"/></svg></span><div><h3>Zamawiasz i płacisz przy barze</h3><p>Wydajemy szybko, nawet w piątek wieczorem.</p></div></li>
+          <li class="card step rv" style="--d:2"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11h16a8 8 0 0 1-16 0zM12 3v4M8 5l1 2M16 5l-1 2"/></svg></span><div><h3>Burger przychodzi do stolika</h3><p>Na wynos dzwonisz wcześniej i odbierasz gotowe.</p></div></li>
         </ol>
       </div>
     </div>
   </section>
 
-  <section class="pair">
+  <section class="night">
     <div class="wrap">
       <div class="head">
-        <h2>Na <span class="plq">rynku</span>, do późna</h2>
-        <p>W piątek i sobotę zamykamy o pierwszej w nocy. Po meczu albo koncercie jeszcze zdążysz.</p>
+        <div>
+          <h2>Na <span>rynku</span>, do późna</h2>
+          <p class="lead">W piątek i sobotę zamykamy o pierwszej w nocy. Po meczu albo koncercie jeszcze zdążysz.</p>
+        </div>
       </div>
       <div class="two">
-        <figure class="ph"><img src="img/p6.webp" srcset="img/p6-800.webp 800w, img/p6.webp 1600w" sizes="(max-width: 767px) 100vw, 50vw" alt="Burger w koszyku obok szklanki piwa na barze wieczorem" loading="lazy"></figure>
-        <figure class="ph"><img src="img/p2-800.webp" alt="Burgery z roztopionym serem na ciemnym tle" loading="lazy" style="object-position: 50% 40%"></figure>
+        <figure class="photo rv"><img src="img/p6.webp" srcset="img/p6-800.webp 800w, img/p6.webp 1600w" sizes="(max-width: 767px) 100vw, 58vw" alt="Burger w koszyku obok szklanki piwa na barze wieczorem" loading="lazy"></figure>
+        <figure class="photo rv" style="--d:1"><img src="img/p2-800.webp" alt="Burgery z roztopionym serem na ciemnym tle" loading="lazy" style="object-position: 50% 40%"></figure>
       </div>
     </div>
   </section>
 
-  <section class="visit" id="dojazd">
-    <div class="wrap">
-      <h2>Dojazd</h2>
-      <a class="street ul" href="https://www.google.com/maps/search/?api=1&query=S%C5%82odowa+bar+%C5%9Arem">Plac 20 Października 18</a>
-      <div class="cols">
-        <table class="hours">
-          <tr data-days="1,2,3,4"><td>Poniedziałek – czwartek</td><td>12:00 – 22:00</td></tr>
-          <tr data-days="5,6"><td>Piątek, sobota</td><td>12:00 – 1:00</td></tr>
-          <tr data-days="0"><td>Niedziela</td><td>zamknięte</td></tr>
-        </table>
-        <div><span class="mono">Na wynos</span><a class="tel ul" href="tel:+48537101774">537 101 774</a></div>
-        <div><span class="mono">Trasa</span><a class="arrow ul" href="https://www.google.com/maps/dir/?api=1&destination=S%C5%82odowa+bar+%C5%9Arem">Google Maps <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+  <section id="dojazd">
+    <div class="wrap visit">
+      <div class="card info rv">
+        <h2>Dojazd</h2>
+        <a class="street" href="https://www.google.com/maps/search/?api=1&query=S%C5%82odowa+bar+%C5%9Arem">Plac 20 Października 18</a>
+        <a class="tel" href="tel:+48537101774"><small>Na wynos</small><b>537 101 774</b></a>
+        <div class="btns">
+          <a class="btn" href="tel:+48537101774"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.18 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.1 9.9a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Zadzwoń</a>
+          <a class="btn btn--soft" href="https://www.google.com/maps/dir/?api=1&destination=S%C5%82odowa+bar+%C5%9Arem"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg> Wyznacz trasę</a>
+        </div>
+      </div>
+      <div class="card hours-card rv" style="--d:1">
+        <h3>Godziny otwarcia</h3>
+        <ul class="hours">
+          <li data-days="1,2,3,4" data-open="12:00-22:00"><span>Poniedziałek – czwartek</span><span>12:00 – 22:00</span></li>
+          <li data-days="5,6" data-open="12:00-01:00"><span>Piątek, sobota</span><span>12:00 – 1:00</span></li>
+          <li data-days="0"><span>Niedziela</span><span>zamknięte</span></li>
+        </ul>
+        <p class="status" data-status></p>
       </div>
     </div>
   </section>
@@ -227,8 +255,26 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
 
 <nav class="actionbar" aria-label="Szybki kontakt">
   <a class="btn" href="tel:+48537101774">Zamów</a>
-  <a class="btn btn--line" href="https://www.google.com/maps/dir/?api=1&destination=S%C5%82odowa+bar+%C5%9Arem">Trasa</a>
+  <a class="btn btn--soft" href="https://www.google.com/maps/dir/?api=1&destination=S%C5%82odowa+bar+%C5%9Arem">Trasa</a>
 </nav>
 <script src="../shared/base.js"></script>
+<script>
+// zakładki menu (strzałki w lewo/prawo przełączają)
+(() => {
+  const tabs = [...document.querySelectorAll('[role="tab"]')];
+  const pick = t => tabs.forEach(b => {
+    const on = b === t;
+    b.setAttribute('aria-selected', on); b.tabIndex = on ? 0 : -1;
+    document.getElementById(b.getAttribute('aria-controls')).hidden = !on;
+  });
+  tabs.forEach((b, i) => {
+    b.addEventListener('click', () => pick(b));
+    b.addEventListener('keydown', e => {
+      if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+      const n = tabs[(i + (e.key === 'ArrowRight' ? 1 : tabs.length - 1)) % tabs.length]; pick(n); n.focus();
+    });
+  });
+})();
+</script>
 </body>
 </html>
