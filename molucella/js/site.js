@@ -54,6 +54,27 @@
     sms.href = `sms:${TEL}${ios ? '&' : '?'}body=${encodeURIComponent(t)}`;
   }
   f.addEventListener('input', upd); f.addEventListener('change', upd); upd();
+  // kreator krok po kroku
+  const steps = f.querySelectorAll('[data-step]');
+  if (steps.length) {
+    f.classList.add('js-wz');
+    const top = f.querySelector('[data-wz-top]'), navw = f.querySelector('[data-wz-nav]');
+    const back = f.querySelector('[data-back]'), next = f.querySelector('[data-next]');
+    top.hidden = false; navw.hidden = false;
+    let cur = 0;
+    const show = i => {
+      cur = i;
+      steps.forEach((s, k) => s.classList.toggle('on', k === i));
+      f.querySelector('[data-wz-n]').textContent = i === steps.length - 1 ? 'Gotowe: sprawdź i wyślij' : `Krok ${i + 1} z ${steps.length}`;
+      f.querySelector('[data-wz-bar]').style.width = ((i + 1) / steps.length * 100) + '%';
+      back.disabled = i === 0;
+      next.hidden = i === steps.length - 1;
+    };
+    back.addEventListener('click', () => show(Math.max(0, cur - 1)));
+    next.addEventListener('click', () => { show(Math.min(steps.length - 1, cur + 1)); f.scrollIntoView({ behavior: 'smooth', block: 'start' }); });
+    show(0);
+  }
+
   const ok = f.querySelector('[data-copy-ok]');
   f.querySelector('[data-copy]').addEventListener('click', async () => {
     try { await navigator.clipboard.writeText(text()); ok.hidden = false; setTimeout(() => ok.hidden = true, 3000); }

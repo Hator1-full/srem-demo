@@ -32,41 +32,54 @@
 <nav class="sheet" id="sheet" aria-label="Menu na telefonie"><a href="">Start<svg class="i-arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="bukiety/">Bukiety<svg class="i-arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="kontakt/">Kontakt<svg class="i-arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn solid" href="bukiety/#zamow">Zamów bukiet</a></nav>
 <main id="main">
 
-<section class="hero">
-  <div class="hero-bg" aria-hidden="true"><img src="img/kalia.webp" srcset="img/kalia-760.webp 760w, img/kalia.webp 1069w" sizes="100vw" width="1069" height="1600" alt="" fetchpriority="high"></div>
-  <div class="wrap hero-in">
-    <h1>Kwiaty na dziś.<br><span class="dim">I&nbsp;na noc też.</span></h1>
-    <p class="lead">Kwiaciarnia przy ul. 1 Maja w&nbsp;Śremie. Bukiety na każdą okazję, wiązanki i&nbsp;dekoracje, a&nbsp;gdy jest zamknięte, kwiatomat działa 24 godziny na dobę.</p>
-    <div class="live" aria-live="polite">
-  <p class="live-row"><span class="dot" aria-hidden="true"></span><span data-status>Kwiaciarnia: sprawdzam godziny…</span></p>
-  <p class="live-row live-24"><span class="dot on" aria-hidden="true"></span><span data-kw>Kwiatomat działa całą dobę</span></p>
-</div>
-    <div hidden><ul class="hours">
+<div class="ticker" aria-live="polite">
+  <div class="wrap ticker-in">
+    <p class="live-row"><span class="dot" aria-hidden="true"></span><span data-status>Kwiaciarnia: sprawdzam godziny…</span></p>
+    <p class="live-row live-24"><span class="dot on" aria-hidden="true"></span><span data-kw>Kwiatomat działa całą dobę</span></p>
+  </div>
+  <div hidden><ul class="hours">
   <li data-days="1,2,3,4,5" data-open="09:00-18:00"><span>Pon. – pt.</span><span>9:00 – 18:00</span></li>
   <li data-days="6" data-open="09:00-14:00"><span>Sobota</span><span>9:00 – 14:00</span></li>
   <li data-days="0"><span>Niedziela</span><span>kwiatomat</span></li>
 </ul></div>
-    <div class="hero-act">
-      <a class="btn solid" href="bukiety/#zamow" data-hero-cta>Złóż bukiet<svg class="i-arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-      <a class="btn line" href="tel:+48604719708"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.18 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.1 9.9a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>604 719 708</a>
+</div>
+
+<section class="tri">
+  <div class="wrap tri-photos" aria-hidden="true">
+    <img class="tp tp-a" src="img/tulipany-760.webp" width="760" height="505" alt="" fetchpriority="high">
+    <img class="tp tp-b" src="img/kalia-760.webp" width="760" height="1137" alt="" fetchpriority="high">
+    <img class="tp tp-c" src="img/kwiaty-760.webp" width="760" height="505" alt="" fetchpriority="high">
+  </div>
+  <div class="wrap tri-txt">
+    <h1>Kwiaty na dziś. <span class="dim">I&nbsp;na noc też.</span></h1>
+    <div class="tri-row">
+      <p class="lead">Kwiaciarnia przy ul. 1 Maja w&nbsp;Śremie. Bukiety na każdą okazję, wiązanki i&nbsp;dekoracje. Gdy jest zamknięte, kwiatomat działa 24 godziny na dobę.</p>
+      <div class="hero-act">
+        <a class="btn solid" href="bukiety/#zamow" data-hero-cta>Złóż bukiet<svg class="i-arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn line" href="tel:+48604719708"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.18 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.1 9.9a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>604 719 708</a>
+      </div>
     </div>
   </div>
 </section>
 
-<section class="tiles">
-  <div class="wrap tiles-in">
-    <a class="tile big rv" href="bukiety/">
-      <img src="img/tulipany-760.webp" srcset="img/tulipany-760.webp 760w, img/tulipany.webp 1600w" sizes="(max-width:860px) 100vw, 58vw" width="1600" height="1063" alt="" loading="lazy">
-      <div class="tile-t"><h2>Bukiety</h2><p>Przykładowe kompozycje i&nbsp;ceny, od małego bukietu do dużego kosza.</p><span class="more">Zobacz<svg class="i-arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
-    </a>
-    <a class="tile rv d1" href="bukiety/#zamow">
-      <img src="img/kwiaty-760.webp" width="760" height="505" alt="" loading="lazy">
-      <div class="tile-t"><h2>Bukiet na zamówienie</h2><p>Okazja, budżet, kolory. Wiadomość ułoży się sama.</p><span class="more">Ułóż<svg class="i-arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
-    </a>
-    <a class="tile rv d2" href="kontakt/#kwiatomat">
-      <img src="img/petunie-760.webp" width="760" height="507" alt="" loading="lazy">
-      <div class="tile-t"><h2>Kwiatomat 24/7</h2><p>Świeże bukiety także w&nbsp;nocy i&nbsp;w&nbsp;niedzielę.</p><span class="more">Gdzie jest<svg class="i-arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
-    </a>
+<section class="strip">
+  <div class="wrap strip-head rv">
+    <h2>W&nbsp;witrynie</h2>
+    <a class="more" href="bukiety/">Wszystkie bukiety<svg class="i-arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  </div>
+  <ul class="strip-row">
+    <li><a href="bukiety/"><img src="img/tulipany-slonce-760.webp" width="760" height="441" alt="Przykładowy bukiet: wiosenny" loading="lazy"><span class="st-n">Wiosenny</span><span class="st-p">od 80 zł</span></a></li><li><a href="bukiety/"><img src="img/stokrotka-760.webp" width="760" height="571" alt="Przykładowy bukiet: biały, klasyczny" loading="lazy"><span class="st-n">Biały, klasyczny</span><span class="st-p">od 120 zł</span></a></li><li><a href="bukiety/"><img src="img/kwiaty-760.webp" width="760" height="505" alt="Przykładowy bukiet: pełen koloru" loading="lazy"><span class="st-n">Pełen koloru</span><span class="st-p">od 150 zł</span></a></li><li><a href="bukiety/"><img src="img/kalia-760.webp" width="760" height="1138" alt="Przykładowy bukiet: elegancki" loading="lazy"><span class="st-n">Elegancki</span><span class="st-p">od 180 zł</span></a></li><li><a href="bukiety/"><img src="img/petunie-760.webp" width="760" height="507" alt="Przykładowy bukiet: do doniczki" loading="lazy"><span class="st-n">Do doniczki</span><span class="st-p">od 35 zł</span></a></li><li><a href="bukiety/"><img src="img/tulipany-760.webp" width="760" height="505" alt="Przykładowy bukiet: tulipany na sztuki" loading="lazy"><span class="st-n">Tulipany na sztuki</span><span class="st-p">od 6 zł</span></a></li>
+  </ul>
+</section>
+
+<section class="kw24">
+  <div class="wrap kw24-in rv">
+    <p class="kw24-n" aria-hidden="true">24<span>/</span>7</p>
+    <div>
+      <h2>Kwiatomat</h2>
+      <p>Zapomniałeś o&nbsp;rocznicy o&nbsp;22:00? Automat ze świeżymi bukietami działa całą dobę, także w&nbsp;niedziele i&nbsp;święta. Płatność kartą lub telefonem.</p>
+      <a class="more" href="kontakt/#kwiatomat">Gdzie stoi<svg class="i-arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
   </div>
 </section>
 
@@ -79,15 +92,7 @@
       <li class="rv d2"><h3>Pożegnanie</h3><p>Wiązanki i&nbsp;wieńce pogrzebowe, z&nbsp;szarfą i&nbsp;napisem.</p></li>
       <li class="rv d3"><h3>Bez okazji</h3><p>Kilka tulipanów na stół też się liczy.</p></li>
     </ul>
-  </div>
-</section>
-
-<section class="ig">
-  <div class="wrap ig-in rv">
-    <div>
-      <h2>Codziennie nowe bukiety<br><span class="dim">na Instagramie i&nbsp;Facebooku</span></h2>
-    </div>
-    <div class="ig-act">
+    <div class="ig-act rv">
       <a class="btn solid" href="https://www.instagram.com/kwiaciarnia_molucella/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg>@kwiaciarnia_molucella</a>
       <a class="btn line" href="https://www.facebook.com/KwiaciarniaMolucella" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.3H7.9v3h2.6V21h3z"/></svg>Facebook</a>
     </div>

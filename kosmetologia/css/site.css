@@ -230,3 +230,49 @@ a.c-v{display:flex;align-items:center;min-height:44px}
   .area{grid-template-columns:96px 1fr;gap:14px}
   .chip{padding:0 14px}
 }
+
+/* --- v2: okładka wyśrodkowana, panorama, karta konsultacji nachodząca na zdjęcie --- */
+.cover{padding-top:clamp(40px,6vw,88px);text-align:center}
+.cover-place{color:var(--mut);font-weight:500;font-size:15px}
+.cover h1{font-size:clamp(48px,8.4vw,128px);line-height:.98;margin:18px auto 0;max-width:11em}
+.cover h1 em{color:var(--acc)}
+.cover-lead{color:var(--mut);font-size:clamp(17px,1.5vw,19px);max-width:34em;margin:22px auto 0}
+.cover-img{margin-top:clamp(36px,5vw,64px);height:clamp(300px,42vw,560px);overflow:hidden}
+.cover-img img{width:100%;height:100%;object-fit:cover;object-position:50% 60%}
+.consult{position:relative;z-index:2;margin-top:clamp(-140px,-10vw,-60px);padding:0 24px}
+.consult-card{width:min(860px,100%);margin-inline:auto;background:var(--paper);border-radius:var(--r);box-shadow:0 0 0 1px var(--line),0 30px 60px -30px rgba(21,35,42,.3);padding:clamp(24px,4vw,48px)}
+.consult-card h2{font-size:clamp(30px,3.4vw,44px);margin-bottom:20px}
+.consult-act{display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px;margin-top:8px;padding-top:22px;border-top:1px solid var(--line)}
+.consult .hero-fb{margin:0}
+.spec{padding:clamp(64px,9vw,128px) 0 clamp(40px,5vw,64px)}
+.spec-list{border-top:1px solid var(--line)}
+.spec-list a{display:grid;grid-template-columns:96px minmax(180px,.8fr) 1.2fr 28px;gap:28px;align-items:center;padding:22px 0;border-bottom:1px solid var(--line)}
+.spec-list img{width:96px;height:96px;border-radius:50%;object-fit:cover}
+.spec-list h3{font-size:clamp(26px,2.6vw,36px)}
+.spec-list p{color:var(--mut)}
+.spec-list a > svg{width:24px;height:24px;color:var(--acc);transition:transform .25s}
+@media (hover:hover){.spec-list a:hover > svg{transform:translateX(6px)}.spec-list a:hover h3{color:var(--acc)}}
+.note-sec{padding:clamp(40px,6vw,80px) 0 clamp(64px,9vw,128px)}
+.note-in{max-width:880px;text-align:center}
+.quote{font:italic 400 clamp(24px,2.6vw,36px)/1.4 var(--serif)}
+.sign{margin:20px 0 28px;color:var(--mut);font-weight:500}
+/* zabiegi: indeks po lewej */
+.list-in{display:grid;grid-template-columns:220px 1fr;gap:clamp(24px,5vw,72px);align-items:start}
+.idx{position:sticky;top:180px;display:flex;flex-direction:column;border-left:1px solid var(--line)}
+.idx a{padding:10px 0 10px 18px;color:var(--mut);font-weight:500;margin-left:-1px;border-left:2px solid transparent}
+.idx a.on{color:var(--ink);border-left-color:var(--acc)}
+@media (hover:hover){.idx a:hover{color:var(--ink)}}
+.tr-group{scroll-margin-top:190px}
+@media (max-width:860px){
+  .cover h1{font-size:clamp(42px,12vw,64px)}
+  .cover-img{height:min(72vw,380px)}
+  .consult{padding:0 14px;margin-top:-48px}
+  .spec-list a{grid-template-columns:72px 1fr 22px;gap:4px 16px}
+  .spec-list img{width:72px;height:72px;grid-row:span 2}
+  .spec-list h3{grid-column:2}
+  .spec-list p{grid-column:2;font-size:15.5px}
+  .spec-list a > svg{grid-column:3;grid-row:1/3}
+  .list-in{grid-template-columns:1fr}
+  .idx{display:none}
+  .consult-act .btn{flex:1 1 100%}
+}

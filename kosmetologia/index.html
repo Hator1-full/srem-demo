@@ -32,79 +32,48 @@
 <nav class="sheet" id="sheet" aria-label="Menu na telefonie"><a href="">Start<svg class="i-arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="zabiegi/">Zabiegi i&nbsp;ceny<svg class="i-arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="kontakt/">Kontakt<svg class="i-arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn solid" href="tel:+48503307601"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.18 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.1 9.9a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>Zadzwoń: 503 307 601</a></nav>
 <main id="main">
 
-<section class="hero">
-  <div class="wrap hero-in">
-    <div class="hero-txt">
-      <p class="hero-place">Śrem, ul. Kilińskiego 28</p>
-      <h1>Skóra, która <em>czuje się dobrze</em></h1>
-      <p class="lead">Gabinet kosmetologii Elwiry Murawki. Leczenie trądziku, makijaż permanentny i&nbsp;trychologia: zawsze od rozmowy i&nbsp;oceny skóry, nie od cennika.</p>
-      <div class="hero-act">
-        <a class="btn solid" href="tel:+48503307601" data-hero-cta><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.18 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.1 9.9a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>Umów wizytę</a>
-        <a class="btn line" href="zabiegi/">Zabiegi i&nbsp;ceny<svg class="i-arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-      </div>
+<section class="cover">
+  <div class="wrap cover-in">
+    <p class="cover-place">Gabinet kosmetologii · Śrem, ul. Kilińskiego 28</p>
+    <h1>Skóra, która <em>czuje się dobrze</em></h1>
+    <p class="cover-lead">Elwira Murawka. Leczenie trądziku, makijaż permanentny i&nbsp;trychologia. Zawsze od rozmowy i&nbsp;oceny skóry, nie od cennika.</p>
+  </div>
+  <figure class="cover-img">
+    <img src="img/poranek.webp" srcset="img/poranek-760.webp 760w, img/poranek.webp 1600w" sizes="100vw" width="1600" height="1067" alt="Poranek: kubek na stoliku przy łóżku z białą pościelą" fetchpriority="high">
+  </figure>
+</section>
+
+<section class="consult">
+  <div class="consult-card">
+    <h2>Z&nbsp;czym przychodzisz?</h2>
+    <div class="chips" role="group" aria-label="Z czym przychodzisz?"><button type="button" class="chip" data-c="tradzik" aria-pressed="false">Trądzik i&nbsp;niedoskonałości</button><button type="button" class="chip" data-c="przebarwienia" aria-pressed="false">Przebarwienia, blizny</button><button type="button" class="chip" data-c="wlosy" aria-pressed="false">Wypadanie włosów</button><button type="button" class="chip" data-c="brwi" aria-pressed="false">Brwi, usta, kreska</button><button type="button" class="chip" data-c="zmeczona" aria-pressed="false">Zmęczona, szara cera</button></div>
+    <div class="ask-out" aria-live="polite">
+      <p class="ask-hint" data-hint>Wybierz, co Cię martwi. Podpowiem, od czego zacząć.</p>
+      <a class="link" href="zabiegi/" data-ask-link hidden>Zobacz dopasowane zabiegi<svg class="i-arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+    <div class="consult-act">
+      <a class="btn solid" href="tel:+48503307601" data-hero-cta><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.18 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.1 9.9a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>Umów konsultację</a>
       <p class="hero-fb"><span class="stars" aria-hidden="true">★★★★★</span> 96% poleceń na Facebooku <span class="muted">(19 opinii)</span></p>
     </div>
-    <figure class="hero-img">
-      <img src="img/herbata.webp" srcset="img/herbata-760.webp 760w, img/herbata.webp 1600w" sizes="(max-width:860px) 92vw, 44vw" width="1600" height="1060" alt="Dłoń trzymająca filiżankę herbaty z cytryną na jasnym tle" fetchpriority="high">
-    </figure>
   </div>
 </section>
 
-<section class="ask">
-  <div class="wrap ask-in rv">
-    <div class="ask-head">
-      <h2>Z&nbsp;czym przychodzisz?</h2>
-      <p>Wybierz, co Cię martwi. Podpowiemy, od czego zacząć.</p>
-    </div>
-    <div>
-      <div class="chips" role="group" aria-label="Z czym przychodzisz?"><button type="button" class="chip" data-c="tradzik" aria-pressed="false">Trądzik i&nbsp;niedoskonałości</button><button type="button" class="chip" data-c="przebarwienia" aria-pressed="false">Przebarwienia, blizny</button><button type="button" class="chip" data-c="wlosy" aria-pressed="false">Wypadanie włosów</button><button type="button" class="chip" data-c="brwi" aria-pressed="false">Brwi, usta, kreska</button><button type="button" class="chip" data-c="zmeczona" aria-pressed="false">Zmęczona, szara cera</button></div>
-      <div class="ask-out" aria-live="polite">
-        <p class="ask-hint" data-hint>Wybierz jedną z&nbsp;opcji powyżej.</p>
-        <a class="link" href="zabiegi/" data-ask-link hidden>Zobacz dopasowane zabiegi<svg class="i-arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="areas">
+<section class="spec">
   <div class="wrap">
-    <h2 class="sec-t rv">Trzy rzeczy, którymi zajmujemy się najczęściej</h2>
-    <div class="area-list">
-      <a class="area rv" href="zabiegi/?p=tradzik">
-        <img src="img/sukulenty-760.webp" width="760" height="1150" alt="" loading="lazy">
-        <div><h3>Terapia trądziku</h3><p>Seria zabiegów i&nbsp;pielęgnacja domowa, rozpisane na tygodnie. Bez obietnic „po jednym razie”.</p><span class="link">Zabiegi<svg class="i-arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
-      </a>
-      <a class="area rv d1" href="zabiegi/?p=brwi">
-        <img src="img/lilia-760.webp" width="760" height="570" alt="" loading="lazy">
-        <div><h3>Makijaż permanentny</h3><p>Brwi, usta i&nbsp;kreska. Kształt rysujemy razem, zanim zaczniemy.</p><span class="link">Zabiegi<svg class="i-arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
-      </a>
-      <a class="area rv d2" href="zabiegi/?p=wlosy">
-        <img src="img/poranek-760.webp" width="760" height="507" alt="" loading="lazy">
-        <div><h3>Trychologia</h3><p>Wypadanie włosów i&nbsp;problemy skóry głowy. Najpierw badanie pod kamerą, potem terapia.</p><span class="link">Zabiegi<svg class="i-arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
-      </a>
-    </div>
+    <h2 class="sec-t rv">Specjalizacje</h2>
+    <ul class="spec-list">
+      <li class="rv"><a href="zabiegi/?p=tradzik"><img src="img/sukulenty-760.webp" width="760" height="1150" alt="" loading="lazy"><h3>Terapia trądziku</h3><p>Seria zabiegów i&nbsp;pielęgnacja domowa, rozpisane na tygodnie. Bez obietnic „po jednym razie”.</p><svg class="i-arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="rv"><a href="zabiegi/?p=brwi"><img src="img/lilia-760.webp" width="760" height="570" alt="" loading="lazy"><h3>Makijaż permanentny</h3><p>Brwi, usta i&nbsp;kreska. Kształt rysujemy razem, zanim zaczniemy.</p><svg class="i-arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="rv"><a href="zabiegi/?p=wlosy"><img src="img/herbata-760.webp" width="760" height="504" alt="" loading="lazy"><h3>Trychologia</h3><p>Wypadanie włosów i&nbsp;problemy skóry głowy. Najpierw badanie pod kamerą, potem terapia.</p><svg class="i-arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+    </ul>
   </div>
 </section>
 
-<section class="visit">
-  <div class="wrap visit-in">
-    <h2 class="sec-t rv">Jak wygląda pierwsza wizyta</h2>
-    <ol class="visit-list">
-      <li class="rv"><h3>Rozmowa</h3><p>Pytam o&nbsp;pielęgnację, leki i&nbsp;to, co już próbowałaś. Nic nie zaczynamy w&nbsp;ciemno.</p></li>
-      <li class="rv d1"><h3>Ocena skóry</h3><p>Oglądam skórę z&nbsp;bliska i&nbsp;tłumaczę, co widzę. Prostym językiem.</p></li>
-      <li class="rv d2"><h3>Plan</h3><p>Dostajesz plan zabiegów i&nbsp;listę kosmetyków do domu. Ty decydujesz, co robimy.</p></li>
-    </ol>
-  </div>
-</section>
-
-<section class="end">
-  <div class="wrap end-in rv">
-    <h2>Umów się telefonicznie</h2>
-    <p>Wizyty po wcześniejszym umówieniu. Jeśli nie odbiorę, oddzwonię.</p>
-    <div class="end-act">
-      <a class="btn solid" href="tel:+48503307601"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.18 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.1 9.9a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>503 307 601</a>
-      <a class="btn line" href="kontakt/">Dojazd i&nbsp;kontakt<svg class="i-arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-    </div>
+<section class="note-sec">
+  <div class="wrap note-in rv">
+    <p class="quote">Pierwsza wizyta to rozmowa. Pytam o&nbsp;pielęgnację, leki i&nbsp;to, co już próbowałaś. Oglądam skórę z&nbsp;bliska i&nbsp;tłumaczę, co widzę. Potem dostajesz plan, a&nbsp;Ty decydujesz, co robimy.</p>
+    <p class="sign">Elwira Murawka, kosmetolog</p>
+    <a class="btn line" href="kontakt/">Dojazd i&nbsp;kontakt<svg class="i-arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
   </div>
 </section>
 

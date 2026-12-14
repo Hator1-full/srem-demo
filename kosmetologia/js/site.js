@@ -39,6 +39,11 @@
   const p = new URLSearchParams(location.search).get('p');
   if (p && HINT[p]) pick(p, false);
 
+  const idx = document.querySelectorAll('.idx a');
+  if (idx.length && 'IntersectionObserver' in window) {
+    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) idx.forEach(a => a.classList.toggle('on', a.hash === '#' + e.target.id)); }), { rootMargin: '-40% 0px -55% 0px' });
+    document.querySelectorAll('.tr-group').forEach(g => io.observe(g));
+  }
   const f = document.querySelector('[data-form]');
   if (f) f.addEventListener('submit', e => {
     e.preventDefault();

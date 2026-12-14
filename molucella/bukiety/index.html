@@ -66,13 +66,19 @@
       <p>Zaznacz, czego potrzebujesz. Gotową wiadomość wyślesz SMS-em albo przez Messengera, a&nbsp;my oddzwonimy z&nbsp;propozycją.</p>
     </div>
     <form class="build-form" data-build novalidate>
+      <div class="wz-top" data-wz-top hidden><p class="wz-n" data-wz-n>Krok 1 z&nbsp;4</p><div class="wz-bar"><span data-wz-bar></span></div></div>
+      <div class="step" data-step>
       <fieldset><legend>Okazja</legend><div class="opts"><label class="opt"><input type="radio" name="okazja" value="Urodziny" checked><span>Urodziny</span></label><label class="opt"><input type="radio" name="okazja" value="Rocznica"><span>Rocznica</span></label><label class="opt"><input type="radio" name="okazja" value="Podziękowanie"><span>Podziękowanie</span></label><label class="opt"><input type="radio" name="okazja" value="Przeprosiny"><span>Przeprosiny</span></label><label class="opt"><input type="radio" name="okazja" value="Ślub"><span>Ślub</span></label><label class="opt"><input type="radio" name="okazja" value="Pożegnanie"><span>Pożegnanie</span></label><label class="opt"><input type="radio" name="okazja" value="Bez okazji"><span>Bez okazji</span></label></div></fieldset>
       <fieldset>
         <legend>Budżet: <output data-budget-out>150 zł</output></legend>
         <input class="range" type="range" name="budzet" min="60" max="400" step="10" value="150" aria-label="Budżet w złotych">
         <div class="range-l" aria-hidden="true"><span>60 zł</span><span>400 zł</span></div>
       </fieldset>
+      </div>
+      <div class="step" data-step>
       <fieldset><legend>Kolory <span class="opt-n">(możesz zaznaczyć kilka)</span></legend><div class="opts"><label class="opt"><input type="checkbox" name="kolor" value="Biel"><span>Biel</span></label><label class="opt"><input type="checkbox" name="kolor" value="Róż"><span>Róż</span></label><label class="opt"><input type="checkbox" name="kolor" value="Czerwień"><span>Czerwień</span></label><label class="opt"><input type="checkbox" name="kolor" value="Żółć i pomarańcz"><span>Żółć i&nbsp;pomarańcz</span></label><label class="opt"><input type="checkbox" name="kolor" value="Pastele"><span>Pastele</span></label><label class="opt"><input type="checkbox" name="kolor" value="Zaskoczcie mnie"><span>Zaskoczcie mnie</span></label></div></fieldset>
+      </div>
+      <div class="step" data-step>
       <fieldset class="two">
         <label class="f"><span>Na kiedy</span>
           <select name="kiedy"><option>Dziś</option><option>Jutro</option><option>W&nbsp;ciągu tygodnia</option><option>Na konkretny dzień (wpiszę niżej)</option></select>
@@ -83,6 +89,8 @@
       </fieldset>
       <label class="f" data-adres hidden><span>Adres dostawy</span><input name="adres" autocomplete="street-address"></label>
       <label class="f"><span>Bilecik lub uwagi <em>(opcjonalnie)</em></span><textarea name="uwagi" rows="3"></textarea></label>
+      </div>
+      <div class="step" data-step>
       <div class="preview">
         <p class="preview-l">Twoja wiadomość</p>
         <p class="preview-t" data-preview></p>
@@ -93,6 +101,8 @@
         <button class="btn line" type="button" data-copy>Kopiuj tekst</button>
       </div>
       <p class="copy-ok" data-copy-ok hidden>Skopiowano. Wklej w&nbsp;Messengerze.</p>
+      </div>
+      <div class="wz-nav" data-wz-nav hidden><button type="button" class="btn line" data-back>Wstecz</button><button type="button" class="btn solid" data-next>Dalej<svg class="i-arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div>
     </form>
   </div>
 </section>

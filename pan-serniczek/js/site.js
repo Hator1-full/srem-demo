@@ -53,3 +53,18 @@
   }));
   f.addEventListener('input', upd); f.addEventListener('change', upd); upd();
 })();
+
+(() => {
+  const v = document.querySelector('[data-vitrine]');
+  if (!v) return;
+  const FL = [["klasyk", "Klasyczny", "Twaróg, masło, jajka, kruchy spód. Bez polepszaczy, bez skrótów.", 12, "krem"], ["malina", "Z malinami", "Klasyczny sernik z warstwą malin i lekko kwaśnym musem.", 14, "maliny"], ["truskawka", "Z truskawkami", "Sezonowo: świeże truskawki na wierzchu.", 14, "truskawki"], ["czekolada", "Czekoladowy", "Ciemna czekolada w masie i na spodzie. Dla łasuchów.", 14, "ciastka"], ["baskijski", "Baskijski", "Przypalony z wierzchu, kremowy w środku. Bez spodu.", 15, "kawa"], ["owoce", "Leśne owoce", "Jagody, jeżyny i porzeczki, galaretka z owoców.", 15, "owoce"]];
+  const tabs = v.querySelectorAll('.vit-tab'), art = v.querySelector('[data-vit-art]');
+  tabs.forEach(t => t.addEventListener('click', () => {
+    const f = FL.find(x => x[0] === t.dataset.k);
+    tabs.forEach(x => x.setAttribute('aria-selected', x === t));
+    art.innerHTML = t.querySelector('svg').outerHTML;
+    v.querySelector('[data-vit-name]').textContent = f[1];
+    v.querySelector('[data-vit-desc]').textContent = f[2];
+    v.querySelector('[data-vit-price]').textContent = f[3] + ' zł';
+  }));
+})();
