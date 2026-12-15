@@ -9,7 +9,7 @@ ul,ol{padding:0;list-style:none}
 button,input,select,textarea{font:inherit;color:inherit}
 h1,h2,h3{text-wrap:balance}
 p{text-wrap:pretty}
-[hidden]{display:none!important}
+[hidden]{display:none!important}.nw{white-space:nowrap}
 .logo{min-height:44px}
 .link,.more{min-height:44px}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
@@ -93,7 +93,7 @@ em{font-style:italic}
 .lead{font-size:clamp(17px,1.5vw,19px);color:var(--mut);max-width:34em;margin-top:22px}
 .hero-act{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
 .hero-fb{margin-top:28px;font-size:15px;display:flex;flex-wrap:wrap;gap:4px 8px;align-items:center}
-.stars{color:#E2A400;letter-spacing:2px;font-size:16px}
+.stars{display:inline-flex;gap:2px;vertical-align:-2px}
 .hero-img{border-radius:999px 999px var(--r) var(--r);overflow:hidden;aspect-ratio:4/5;background:var(--acc-2)}
 .hero-img img{width:100%;height:100%;object-fit:cover;object-position:62% 50%}
 

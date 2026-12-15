@@ -35,7 +35,7 @@ section { padding: clamp(72px, 9vw, 112px) 0; }
 
 .nav { position: sticky; top: 0; z-index: 60; background: var(--bg); box-shadow: 0 10px 24px -20px rgb(0 0 0 / .9); }
 .nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 70px; gap: 24px; }
-.logo { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+.logo { display: flex; align-items: center; gap: 12px; text-decoration: none; min-height: 44px; }
 .logo b { background: var(--accent); color: var(--on-accent); font: 900 17px/1 var(--f-head); font-stretch: 125%; padding: 9px 9px 8px; border-radius: 8px; }
 .logo span { font-weight: 600; font-size: 15px; }
 .nav ul { display: flex; gap: 4px; margin-left: auto; }
@@ -143,6 +143,8 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
   .visit .info, .hours-card { padding: 24px; }
   .phones { grid-template-columns: 1fr; }
 }
+.street { display: inline-flex; align-items: center; min-height: 44px; }
+@media (max-width: 360px) { .jobs { grid-template-columns: 1fr; } }
 </style>
 </head>
 <body>

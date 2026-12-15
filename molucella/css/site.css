@@ -9,7 +9,7 @@ ul,ol{padding:0;list-style:none}
 button,input,select,textarea{font:inherit;color:inherit}
 h1,h2,h3{text-wrap:balance}
 p{text-wrap:pretty}
-[hidden]{display:none!important}
+[hidden]{display:none!important}.nw{white-space:nowrap}
 .logo{min-height:44px}
 .link,.more{min-height:44px}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}

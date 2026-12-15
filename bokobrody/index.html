@@ -27,7 +27,7 @@
   --shadow: 0 1px 2px rgb(0 0 0 / .3), 0 14px 34px -16px rgb(0 0 0 / .7); --shadow-hover: 0 2px 4px rgb(0 0 0 / .3), 0 24px 44px -16px rgb(0 0 0 / .8);
   --f-head:"Oswald", Impact, sans-serif; --f-text:"Manrope", system-ui, sans-serif; --f-btn:"Manrope", system-ui, sans-serif;
   --r: 12px; --r-btn: 8px; --bar-bg:#1A1310; }
-h2 { font: 600 clamp(38px, 5vw, 64px)/1 var(--f-head); text-transform: uppercase; letter-spacing: .005em; }
+h2 { font: 600 clamp(38px, 5vw, 64px)/1.16 var(--f-head); text-transform: uppercase; letter-spacing: .005em; }
 h3 { font: 600 24px/1.1 var(--f-head); text-transform: uppercase; letter-spacing: .01em; }
 section { padding: clamp(72px, 9vw, 120px) 0; }
 .lead { color: var(--muted); font-size: 18px; max-width: 34em; margin-top: 14px; }
@@ -36,7 +36,7 @@ section { padding: clamp(72px, 9vw, 120px) 0; }
 /* nawigacja nad zdjęciem */
 .nav { position: absolute; top: 0; left: 0; right: 0; z-index: 60; }
 .nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 80px; gap: 24px; }
-.logo { font: 700 26px/1 var(--f-head); text-transform: uppercase; letter-spacing: .04em; text-decoration: none; color: #fff; }
+.logo { font: 700 26px/1 var(--f-head); text-transform: uppercase; letter-spacing: .04em; text-decoration: none; color: #fff; display: inline-flex; align-items: center; min-height: 44px; }
 .logo span { color: var(--accent); }
 .nav ul { display: flex; gap: 4px; margin-left: auto; }
 .nav ul a { display: block; padding: 10px 14px; border-radius: 8px; font-weight: 600; font-size: 15px; text-decoration: none; color: #fff; transition: background-color .2s; }
@@ -47,7 +47,7 @@ section { padding: clamp(72px, 9vw, 120px) 0; }
 .hero > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 45%; }
 .hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgb(26 19 16 / .55) 0%, rgb(26 19 16 / .15) 30%, rgb(26 19 16 / .7) 62%, #1A1310 100%); }
 .hero .wrap { position: relative; z-index: 2; padding: 140px 0 72px; }
-.hero h1 { font: 700 clamp(52px, 8.4vw, 116px)/.95 var(--f-head); text-transform: uppercase; color: #fff; max-width: 11em; letter-spacing: .005em; }
+.hero h1 { font: 700 clamp(52px, 8.4vw, 116px)/1.16 var(--f-head); text-transform: uppercase; color: #fff; max-width: 11em; letter-spacing: .005em; }
 .hero h1 span { color: var(--accent); }
 .hero .sub { font-size: clamp(18px, 1.5vw, 21px); color: #E9DED5; max-width: 32em; margin-top: 20px; }
 .hero .cta { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 32px; }
@@ -63,7 +63,7 @@ section { padding: clamp(72px, 9vw, 120px) 0; }
 .price-card.combo { background: var(--accent-soft); }
 .price-card.combo .save { display: inline-flex; align-self: flex-start; gap: 6px; align-items: center; padding: 4px 10px; border-radius: 6px; background: rgb(217 35 43 / .22); color: var(--on-soft); font-size: 13px; font-weight: 700; }
 .book-card { padding: 26px; display: flex; flex-direction: column; justify-content: space-between; gap: 18px; background: var(--accent); color: #fff; }
-.book-card p { color: #FFE3E0; font-size: 15px; }
+.book-card p { color: #FFFFFF; font-size: 15px; }
 .book-card .btn { background: #fff; color: #A3151B; }
 .book-card .btn:hover { background: #FFE9E7; }
 
@@ -88,7 +88,7 @@ section { padding: clamp(72px, 9vw, 120px) 0; }
 .visit dl { display: grid; gap: 16px; margin: 0; }
 .visit dt { font-size: 14px; color: var(--muted); font-weight: 600; }
 .visit dd { margin: 2px 0 0; font-size: 19px; font-weight: 700; }
-.visit dd a { text-decoration: none; }
+.visit dd a { text-decoration: none; display: inline-flex; align-items: center; min-height: 44px; }
 .visit dd a:hover { color: var(--on-soft); }
 .visit .btns { display: flex; gap: 10px; flex-wrap: wrap; margin-top: auto; }
 .visit .photo { min-height: 380px; }

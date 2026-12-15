@@ -9,7 +9,7 @@ ul,ol{padding:0;list-style:none}
 button,input,select,textarea{font:inherit;color:inherit}
 h1,h2,h3{text-wrap:balance}
 p{text-wrap:pretty}
-[hidden]{display:none!important}
+[hidden]{display:none!important}.nw{white-space:nowrap}
 .logo{min-height:44px}
 .link,.more{min-height:44px}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
@@ -45,11 +45,11 @@ p{text-wrap:pretty}
   .js .rv{opacity:1;transform:none}
 }
 
-/* --- Pan Serniczek: twaróg, malina, czekolada; Caprasimo + Outfit, miękkie, okrągłe --- */
+/* --- Pan Serniczek: twaróg, malina, czekolada; Young Serif + Outfit, miękkie, okrągłe --- */
 :root{
   --bg:#F7F5F2; --card:#FFFFFF; --cream:#F1E9DF; --ink:#2A1E1A; --mut:#6A5A53; --acc:#B8264F; --acc-d:#951B3E; --acc-soft:#F7E3E8;
   --line:rgba(42,30,26,.1); --r:22px; --r-s:14px;
-  --disp:"Caprasimo",Georgia,serif; --sans:"Outfit",system-ui,sans-serif;
+  --disp:"Young Serif",Georgia,serif; --sans:"Outfit",system-ui,sans-serif;
   --shadow:0 1px 2px rgba(42,30,26,.05),0 10px 30px -12px rgba(42,30,26,.16);
 }
 body{background:var(--bg);color:var(--ink);font:400 17.5px/1.6 var(--sans)}
@@ -92,7 +92,7 @@ h3{font-weight:700;line-height:1.2}
 .hero{padding:clamp(24px,4vw,56px) 0 clamp(56px,7vw,96px)}
 .hero-in{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,72px);align-items:center}
 .rating{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;font-size:15.5px;margin-bottom:20px}
-.stars{color:#E8A700;letter-spacing:1px;font-size:17px}
+.stars{display:inline-flex;gap:2px;vertical-align:-2px}
 .hero h1{font-size:clamp(46px,6.4vw,86px)}
 .lead{color:var(--mut);font-size:clamp(17px,1.5vw,19px);max-width:33em;margin-top:22px}
 .hero-act{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
